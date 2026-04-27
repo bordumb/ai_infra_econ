@@ -1,0 +1,11 @@
+source_id: aba_state_bar_aggregator
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  ABA Formal Opinion 512 (Jul 2024); NY State Bar 1245 (Apr 2024); CA Bar
+  AI guidance (Nov 2024). All three tighten gatekeeping; satisfy the
+  qualitative trend Prediction 7 anticipates.
+sources:
+  - https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf
+  - https://nysba.org/ethics-opinions/
+  - https://www.calbar.ca.gov/Portals/0/documents/practice/genAI-aug-2024.pdf

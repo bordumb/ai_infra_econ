@@ -1,0 +1,13 @@
+{
+  "branch_name": "fn-5",
+  "created_at": "2026-04-27T02:47:13.643034Z",
+  "depends_on_epics": [],
+  "id": "fn-5",
+  "next_task": 1,
+  "plan_review_status": "unknown",
+  "plan_reviewed_at": null,
+  "spec_path": ".flow/specs/fn-5.md",
+  "status": "open",
+  "title": "Honest 100%: wire every dead module + replace every stub + complete every config",
+  "updated_at": "2026-04-27T02:48:05.222174Z"
+}

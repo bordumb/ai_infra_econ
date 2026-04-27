@@ -1,0 +1,222 @@
+# Originality claims and named priors for the delta-audit module.
+# Adding a prior or claim = editing this file.
+claims:
+  - id: claim_1_apparatus_1
+    label: "Encoder-input collapse / no-go theorem against reskilling"
+    delta_summary: |
+      Quantitative variance-collapse-driven pipeline degradation prediction;
+      training-policy-on-encoder cannot recover lost capacity.
+    priors: [susskind_2015, acemoglu_restrepo, korinek_suh_2024, shumailov_2024, luo_2010]
+
+  - id: claim_2_signaling_inversion
+    label: "Conspicuous-production signaling-regime inversion"
+    delta_summary: |
+      Regime-change claim: positive market reaction to non-NPV-justified capex
+      in current regime; punished discipline-framed cuts.
+    priors: [milgrom_roberts_1986, trueman_1986, jensen_1986, brown_2019, cornell_damodaran_2020]
+
+  - id: claim_3_autophagic_rosenzweig
+    label: "Autophagic capital with Rosenzweig signature"
+    delta_summary: |
+      Predator-prey assignment: AI capital = predator, cognitive wage = prey;
+      Type II response with carrying-capacity enrichment producing Hopf.
+    priors: [streeck_2014, goodwin_1967, wang_hu_2026, brander_taylor_1998, alemohammad_2023]
+
+  - id: claim_4_hopf_irreversibility
+    label: "Hopf-induced institutional irreversibility (not saddle-node)"
+    delta_summary: |
+      Hopf typing + sigma operationalization + Collins scarcity rent +
+      Hegelian negation-of-the-negation as conservation of form.
+    priors: [smug_ashwin_sornette_2018, keen_minsky, scheffer_2009, postone_1993, collins_1979]
+
+  - id: claim_5_double_loaded_pension
+    label: "Double-loaded pension contradiction (wrong-way risk extension)"
+    delta_summary: |
+      Tech-cognitive-labor specific wrong-way risk: same labor variable enters
+      asset and liability sides of pension instrument with opposite signs.
+    priors: [blackburn_2002, streeck_2014_buying, davis_2009, brunnermeier_pedersen_2009, tooze_chartbook_2026]
+
+  - id: claim_6_pe_credentialed
+    label: "PE as institutional form of credentialed-rent extraction"
+    delta_summary: |
+      PE captures operational infrastructure, leaves credentialing authority
+      with licensees, positions for post-rupture rent renomination.
+    priors: [appelbaum_batt_2014, gondi_song_2017, bruch_cooper_gupta_2024, kosman_pe, collins_1979]
+
+priors:
+  - id: susskind_2015
+    citation: "Susskind & Susskind (2015) The Future of the Professions"
+    year: 2015
+    claim_summary: |
+      Qualitative pipeline-of-experts problem stated in prose: how do people
+      learn their trade when machines do the routine work?
+    delta_against: [claim_1_apparatus_1]
+
+  - id: acemoglu_restrepo
+    citation: "Acemoglu & Restrepo task-based displacement framework"
+    year: 2018
+    claim_summary: "Task-based labor displacement with skills as static inputs."
+    delta_against: [claim_1_apparatus_1]
+
+  - id: korinek_suh_2024
+    citation: "Korinek & Suh, NBER 32255 (2024)"
+    year: 2024
+    claim_summary: "AGI scenarios as upper-tail capacity exhaustion."
+    delta_against: [claim_1_apparatus_1]
+
+  - id: shumailov_2024
+    citation: "Shumailov et al., Nature 631 (2024)"
+    year: 2024
+    claim_summary: "Variance collapse rigorously defined for ML systems."
+    delta_against: [claim_1_apparatus_1]
+
+  - id: luo_2010
+    citation: "Luo, FRB FEDS 2010-02"
+    year: 2010
+    claim_summary: "Shannon capacity bound on worker information processing."
+    delta_against: [claim_1_apparatus_1]
+
+  - id: milgrom_roberts_1986
+    citation: "Milgrom & Roberts (1986) money-burning advertising"
+    year: 1986
+    claim_summary: "Dissipative-signaling formal mechanism in advertising."
+    delta_against: [claim_2_signaling_inversion]
+
+  - id: trueman_1986
+    citation: "Trueman (1986) capex announcements"
+    year: 1986
+    claim_summary: "Capex announcements as positive NPV-credible signal."
+    delta_against: [claim_2_signaling_inversion]
+
+  - id: jensen_1986
+    citation: "Jensen (1986) free cash flow"
+    year: 1986
+    claim_summary: "Wasteful capex punished as empire-building."
+    delta_against: [claim_2_signaling_inversion]
+
+  - id: brown_2019
+    citation: "Brown (2019) Journal of Economic Issues"
+    year: 2019
+    claim_summary: "Veblenian conspicuous waste extended to firm-level overhead."
+    delta_against: [claim_2_signaling_inversion]
+
+  - id: cornell_damodaran_2020
+    citation: "Cornell & Damodaran (2020) Big Market Delusion"
+    year: 2020
+    claim_summary: "AI capex framed as mispricing or delusion (no signaling regime)."
+    delta_against: [claim_2_signaling_inversion]
+
+  - id: streeck_2014
+    citation: "Streeck (2014/2016) How Will Capitalism End?"
+    year: 2014
+    claim_summary: "Capitalism dying from an overdose of itself (no formal model)."
+    delta_against: [claim_3_autophagic_rosenzweig]
+
+  - id: goodwin_1967
+    citation: "Goodwin (1967) growth cycle"
+    year: 1967
+    claim_summary: "Marxian Lotka-Volterra: predator=wage share, prey=employment."
+    delta_against: [claim_3_autophagic_rosenzweig]
+
+  - id: wang_hu_2026
+    citation: "Wang & Hu, arXiv:2601.03547 (Jan 2026)"
+    year: 2026
+    claim_summary: "Generalized Lotka-Volterra of AI capital with INVERTED predation direction."
+    delta_against: [claim_3_autophagic_rosenzweig]
+    arxiv_id: "2601.03547"
+
+  - id: brander_taylor_1998
+    citation: "Brander & Taylor (1998) Easter Island"
+    year: 1998
+    claim_summary: "Predator-prey resource model without information-economy interpretation."
+    delta_against: [claim_3_autophagic_rosenzweig]
+
+  - id: alemohammad_2023
+    citation: "Alemohammad et al. (2023); Shumailov et al. (2024)"
+    year: 2023
+    claim_summary: "ML 'autophagy' in training-data domain (terminological collision)."
+    delta_against: [claim_3_autophagic_rosenzweig]
+
+  - id: smug_ashwin_sornette_2018
+    citation: "Smug, Ashwin & Sornette (2018) PLOS ONE"
+    year: 2018
+    claim_summary: "Saddle-node + Hopf codimension-two in coupled stock-bond dynamics."
+    delta_against: [claim_4_hopf_irreversibility]
+
+  - id: keen_minsky
+    citation: "Keen, Minsky models"
+    year: 2020
+    claim_summary: "Saddle-node and Bautin bifurcations in debt-deflation systems."
+    delta_against: [claim_4_hopf_irreversibility]
+
+  - id: scheffer_2009
+    citation: "Scheffer (2009) Critical Transitions"
+    year: 2009
+    claim_summary: "Generic tipping-equals-saddle-node framework."
+    delta_against: [claim_4_hopf_irreversibility]
+
+  - id: postone_1993
+    citation: "Postone (1993) Time, Labor, and Social Domination"
+    year: 1993
+    claim_summary: "Form of value preserved across capital's self-transformation."
+    delta_against: [claim_4_hopf_irreversibility]
+
+  - id: collins_1979
+    citation: "Collins (1979, 2019) The Credential Society"
+    year: 1979
+    claim_summary: "Credentials as scarcity rent."
+    delta_against: [claim_4_hopf_irreversibility, claim_6_pe_credentialed]
+
+  - id: blackburn_2002
+    citation: "Blackburn (2002) Banking on Death; Age Shock (2006)"
+    year: 2002
+    claim_summary: "Pensions-against-their-own-beneficiaries / grey capitalism."
+    delta_against: [claim_5_double_loaded_pension]
+
+  - id: streeck_2014_buying
+    citation: "Streeck (2014) Buying Time"
+    year: 2014
+    claim_summary: "Pensioners as bloc on whom legitimation crisis discharged."
+    delta_against: [claim_5_double_loaded_pension]
+
+  - id: davis_2009
+    citation: "Davis (2009) Managed by the Markets"
+    year: 2009
+    claim_summary: "Portfolio society: workers own (via 401k) firms downsizing them."
+    delta_against: [claim_5_double_loaded_pension]
+
+  - id: brunnermeier_pedersen_2009
+    citation: "Brunnermeier & Pedersen (2009) Market & Funding Liquidity"
+    year: 2009
+    claim_summary: "Wrong-way risk canonical reference (credit derivatives case)."
+    delta_against: [claim_5_double_loaded_pension]
+
+  - id: tooze_chartbook_2026
+    citation: "Tooze, Chartbook (Oct 2025–Feb 2026)"
+    year: 2026
+    claim_summary: "AI capex as 2% GDP fiscal stimulus (no pension-liability close)."
+    delta_against: [claim_5_double_loaded_pension]
+
+  - id: appelbaum_batt_2014
+    citation: "Appelbaum & Batt (2014) Private Equity at Work"
+    year: 2014
+    claim_summary: "PE-in-healthcare empirical pattern documented."
+    delta_against: [claim_6_pe_credentialed]
+
+  - id: gondi_song_2017
+    citation: "Gondi & Song, NEJM commentary (2017)"
+    year: 2017
+    claim_summary: "PE-in-healthcare commentary."
+    delta_against: [claim_6_pe_credentialed]
+
+  - id: bruch_cooper_gupta_2024
+    citation: "Bruch, Cooper, Gupta JAMA series 2020–2024"
+    year: 2024
+    claim_summary: "PE-in-healthcare empirical analyses."
+    delta_against: [claim_6_pe_credentialed]
+
+  - id: kosman_pe
+    citation: "Kosman, Stoller, Phalippou — PE-as-financialization literature"
+    year: 2018
+    claim_summary: "PE as financial extraction without credentialed-sector specificity."
+    delta_against: [claim_6_pe_credentialed]

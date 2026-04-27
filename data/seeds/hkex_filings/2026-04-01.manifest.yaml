@@ -1,0 +1,8 @@
+source_id: hkex_filings
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  Tencent FY2024 annual capex (placeholder — primary path is the
+  tencent_capex source which has standalone-quarterly data).
+sources:
+  - https://www.tencent.com/en-us/investors/financial-news.html

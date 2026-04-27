@@ -1,0 +1,9 @@
+source_id: regulatory_cpom_actions
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  Empty seed: no major-state CPOM (corporate practice of medicine)
+  enforcement action with material divestiture has occurred. Track via
+  state-AG announcements and AMA Litigation Center bulletins.
+sources:
+  - https://www.ama-assn.org/practice-management/private-practices/corporate-practice-medicine

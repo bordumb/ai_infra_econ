@@ -1,0 +1,19 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-04-27T03:16:48.092450Z",
+  "depends_on": [],
+  "epic": "fn-6",
+  "evidence": {
+    "completed_at": "2026-04-27T03:27:28Z",
+    "summary_file": "/tmp/done-fn-6.17.md",
+    "task": "fn-6.17"
+  },
+  "id": "fn-6.17",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-6.17.md",
+  "status": "done",
+  "title": "just diff recipe: delta between last two history snapshots",
+  "updated_at": "2026-04-27T03:27:29.154845Z"
+}

@@ -1,0 +1,22 @@
+{
+  "assignee": "bordumbb@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-04-27T01:48:18.729506Z",
+  "created_at": "2026-04-27T00:39:08.533275Z",
+  "depends_on": [
+    "fn-2.1",
+    "fn-2.3"
+  ],
+  "epic": "fn-2",
+  "evidence": {
+    "completed_at": "2026-04-27T01:48:48Z",
+    "summary_file": "/tmp/done-fn-2.7.md",
+    "task": "fn-2.7"
+  },
+  "id": "fn-2.7",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.7.md",
+  "status": "done",
+  "title": "PDF sources: ERCOT large-load + Dominion IRP",
+  "updated_at": "2026-04-27T01:48:48.805996Z"
+}

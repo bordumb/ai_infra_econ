@@ -1,0 +1,22 @@
+{
+  "assignee": "bordumbb@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-04-27T01:49:37.680122Z",
+  "created_at": "2026-04-27T00:59:53.811305Z",
+  "depends_on": [
+    "fn-3.2",
+    "fn-3.3"
+  ],
+  "epic": "fn-3",
+  "evidence": {
+    "completed_at": "2026-04-27T01:50:42Z",
+    "summary_file": "/tmp/done-fn-3.4.md",
+    "task": "fn-3.4"
+  },
+  "id": "fn-3.4",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-3.4.md",
+  "status": "done",
+  "title": "BLS QCEW/OEWS wage-bill ingest + W(t) construction for ecology comparison",
+  "updated_at": "2026-04-27T01:50:43.200914Z"
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "body_id": "aba",
+    "date": "2024-07-29",
+    "direction": "tighten",
+    "domain": "competence_and_supervision",
+    "summary": "ABA Formal Opinion 512 — generative AI use by lawyers; reaffirms competence and confidentiality duties; effectively tightens by raising bar for use."
+  },
+  {
+    "body_id": "ny_bar",
+    "date": "2024-04-15",
+    "direction": "tighten",
+    "domain": "ai_disclosure",
+    "summary": "NY State Bar Opinion 1245 — duty to disclose AI use to client; tightens via affirmative consent requirement."
+  },
+  {
+    "body_id": "ca_bar",
+    "date": "2024-11-15",
+    "direction": "tighten",
+    "domain": "competence",
+    "summary": "California Bar AI guidance — competence + confidentiality + supervision obligations clarified for AI tools."
+  }
+]

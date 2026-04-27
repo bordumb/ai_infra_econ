@@ -1,0 +1,19 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-04-27T02:48:40.225751Z",
+  "depends_on": [],
+  "epic": "fn-5",
+  "evidence": {
+    "completed_at": "2026-04-27T02:52:31Z",
+    "summary_file": "/tmp/done-fn-5.7.md",
+    "task": "fn-5.7"
+  },
+  "id": "fn-5.7",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-5.7.md",
+  "status": "done",
+  "title": "Wire apparatus adequacy probes (CLI + just-run + report)",
+  "updated_at": "2026-04-27T02:52:31.544354Z"
+}

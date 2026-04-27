@@ -1,0 +1,19 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-04-27T02:48:40.990012Z",
+  "depends_on": [],
+  "epic": "fn-5",
+  "evidence": {
+    "completed_at": "2026-04-27T02:56:04Z",
+    "summary_file": "/tmp/done-fn-5.10.md",
+    "task": "fn-5.10"
+  },
+  "id": "fn-5.10",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-5.10.md",
+  "status": "done",
+  "title": "Real PJM XLSX parser via openpyxl + fixture test",
+  "updated_at": "2026-04-27T02:56:04.592773Z"
+}

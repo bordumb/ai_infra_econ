@@ -1,0 +1,8 @@
+source_id: cbre_datacenter_forecast
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  Hostile / counter-evidence. CBRE forecasts strong absorption — counter
+  to essay's P5 (energy realization gap).
+sources:
+  - https://www.cbre.com/insights/reports/north-america-data-center-trends

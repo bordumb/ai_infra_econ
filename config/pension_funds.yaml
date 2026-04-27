@@ -1,0 +1,71 @@
+pension_funds:
+  - id: nbim
+    name: Norges Bank Investment Management
+    jurisdiction: "no"
+    aum_usd_b: 2200
+    reporting:
+      regime: full_holdings_quarterly
+      lag_months: 0
+      url_pattern: "https://www.nbim.no/.../{year}-{quarter}.csv"
+    passive_share: 0.65
+    tags: [oecd_major, sovereign_wealth]
+
+  - id: cppib
+    name: Canada Pension Plan Investment Board
+    jurisdiction: ca
+    aum_usd_b: 525
+    reporting:
+      regime: top_n_quarterly
+      lag_months: 1
+    passive_share: 0.45
+    tags: [oecd_major, public_db]
+
+  - id: gpif
+    name: Government Pension Investment Fund (Japan)
+    jurisdiction: jp
+    aum_usd_b: 1500
+    reporting:
+      regime: top_n_annual
+      lag_months: 6
+    passive_share: 0.85
+    tags: [oecd_major, public_db]
+
+  - id: abp
+    name: Stichting Pensioenfonds ABP / APG
+    jurisdiction: nl
+    aum_usd_b: 600
+    reporting:
+      regime: top_n_quarterly
+      lag_months: 2
+    passive_share: 0.50
+    tags: [oecd_major, public_db]
+
+  - id: otpp
+    name: Ontario Teachers' Pension Plan
+    jurisdiction: ca
+    aum_usd_b: 250
+    reporting:
+      regime: top_n_annual
+      lag_months: 4
+    passive_share: 0.30
+    tags: [oecd_major, public_db]
+
+  - id: uss
+    name: Universities Superannuation Scheme (UK)
+    jurisdiction: gb
+    aum_usd_b: 100
+    reporting:
+      regime: top_n_annual
+      lag_months: 6
+    passive_share: 0.40
+    tags: [oecd_major, public_db]
+
+  - id: calpers
+    name: California Public Employees' Retirement System
+    jurisdiction: us
+    aum_usd_b: 500
+    reporting:
+      regime: 13f_quarterly
+      lag_months: 1
+    passive_share: 0.55
+    tags: [oecd_major, public_db]

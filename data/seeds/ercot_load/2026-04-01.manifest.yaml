@@ -1,0 +1,11 @@
+source_id: ercot_load
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  ERCOT large-load queue total (~233 GW) from December 2025 board deck.
+  Energized large-load (~22 GW realized through Q3 2025) from MIS report.
+  PDF extraction pipeline is a follow-on; manual seed is the realistic
+  MVP per fn-2.7 spec.
+sources:
+  - https://www.ercot.com/files/docs/2025/12/02/16.2-System-Planning-and-Weatherization-Update_Revised.pdf
+  - https://www.ercot.com/files/docs/2025/12/23/2025-Report-on-Existing-and-Potential-Electric-System-Constraints-and-Needs.pdf

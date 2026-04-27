@@ -1,0 +1,72 @@
+jurisdictions:
+  - id: ae
+    name: United Arab Emirates
+    region: gulf
+    ai_fdi_exposure: very_high
+    capital_account_openness: 0.85
+    sudden_stop_fragility: medium
+    fdi_data_source: imf_cdis
+    tags: [periphery, ai_hub]
+
+  - id: sa
+    name: Saudi Arabia
+    region: gulf
+    ai_fdi_exposure: very_high
+    capital_account_openness: 0.55
+    sudden_stop_fragility: medium
+    fdi_data_source: imf_cdis
+    tags: [periphery, ai_hub]
+
+  - id: vn
+    name: Vietnam
+    region: se_asia
+    ai_fdi_exposure: high
+    capital_account_openness: 0.35
+    sudden_stop_fragility: high
+    fdi_data_source: imf_cdis
+    tags: [periphery, ai_hub]
+
+  - id: "in"
+    name: India
+    region: south_asia
+    ai_fdi_exposure: high
+    capital_account_openness: 0.40
+    sudden_stop_fragility: medium
+    fdi_data_source: rbi_fdi
+    tags: [periphery, ai_hub]
+
+  - id: id
+    name: Indonesia
+    region: se_asia
+    ai_fdi_exposure: medium
+    capital_account_openness: 0.50
+    sudden_stop_fragility: medium
+    fdi_data_source: imf_cdis
+    tags: [periphery]
+
+  - id: qa
+    name: Qatar
+    region: gulf
+    ai_fdi_exposure: medium
+    capital_account_openness: 0.80
+    sudden_stop_fragility: low
+    fdi_data_source: imf_cdis
+    tags: [periphery]
+
+  - id: "us"
+    name: United States
+    region: na
+    ai_fdi_exposure: medium
+    capital_account_openness: 1.00
+    sudden_stop_fragility: low
+    fdi_data_source: bea
+    tags: [center, ai_hub]
+
+  - id: cn
+    name: China
+    region: east_asia
+    ai_fdi_exposure: medium
+    capital_account_openness: 0.30
+    sudden_stop_fragility: low
+    fdi_data_source: safe
+    tags: [center, ai_hub]

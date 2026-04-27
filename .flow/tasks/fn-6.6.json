@@ -1,0 +1,19 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-04-27T03:16:45.564813Z",
+  "depends_on": [],
+  "epic": "fn-6",
+  "evidence": {
+    "completed_at": "2026-04-27T03:21:22Z",
+    "summary_file": "/tmp/done-fn-6.6.md",
+    "task": "fn-6.6"
+  },
+  "id": "fn-6.6",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-6.6.md",
+  "status": "done",
+  "title": "NY Fed URL: investigate stale URL + add fixture fallback",
+  "updated_at": "2026-04-27T03:21:22.670496Z"
+}

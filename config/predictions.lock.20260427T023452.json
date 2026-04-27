@@ -1,0 +1,396 @@
+{
+  "snapshot_at": "2026-04-27T02:34:52.265966+00:00",
+  "snapshot_by": "bordumb",
+  "essay_sha256": "8a8d77def1d7a09e03255d597a99d5b837006c8215ae2e8210a1fb49f1f0c2c6",
+  "predictions_yaml_sha256": "30d03ae08643394137d1a8170f2493c022ae14a3c9eca0fef055056110a08fa6",
+  "claims_yaml_sha256": "1b8211fa40c7efdde06e1321d5e5caf50984a0fe6ab51068874e4d55e76aa8a8",
+  "anchors_yaml_sha256": "e2318f11dfff9162f0a27a1ebbdebbb5f3be2775fac8cca07b67a793daff277e",
+  "predictions_frozen": [
+    {
+      "id": "P1_hyperscaler_capex_revision",
+      "tier": 1,
+      "confidence": 0.6,
+      "text": "At least one of the Big Four hyperscalers (Microsoft, Alphabet, Meta, Amazon)\nwill announce a quarter-over-quarter capex reduction of >10% during\nApr 2026 \u2013 Apr 2027, framed as efficiency, with negative equity-market\nreaction (>5% multiple compression) within 10 trading days.\n",
+      "mechanism": "claim_2_signaling_inversion",
+      "window": {
+        "start": "2026-04-01",
+        "end": "2027-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "no_qoq_capex_reduction",
+            "parameters": {
+              "entity_tags": [
+                "hyperscaler",
+                "big_four"
+              ],
+              "threshold_pct": -10.0,
+              "framing": "efficiency"
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "positive_market_reaction_following_reduction",
+            "parameters": {
+              "window_days": 10,
+              "threshold_pct": 5.0
+            }
+          }
+        ]
+      },
+      "data_dependencies": [
+        "corporate_capex.quarterly",
+        "equity_multiples.forward_pe",
+        "earnings_calls.framing"
+      ]
+    },
+    {
+      "id": "P2_entry_cohort_underemployment",
+      "tier": 1,
+      "confidence": 0.65,
+      "text": "Recent-graduate underemployment (NY Fed measure) exceeds 45% for two\nconsecutive quarters during Apr 2026 \u2013 Apr 2027, concentrated in SOC 13\nand SOC 15 with senior-tier (35+) stable.\n",
+      "mechanism": "claim_1_apparatus_1",
+      "window": {
+        "start": "2026-04-01",
+        "end": "2027-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "series_below_threshold",
+            "parameters": {
+              "series": "labor.recent_grad_underemployment",
+              "threshold": 0.4,
+              "min_quarters": 1
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "cohort_pattern_inverted",
+            "parameters": {
+              "entry_series": "labor.entry_cohort_employment",
+              "senior_series": "labor.senior_cohort_employment",
+              "socs": [
+                13,
+                15
+              ]
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "pattern_uniform_across_occupations",
+            "parameters": {
+              "series_template": "labor.entry_cohort_employment.{soc}",
+              "socs_in": [
+                13,
+                15
+              ],
+              "socs_compare": [
+                11,
+                17,
+                19,
+                21,
+                23,
+                25,
+                27,
+                29
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "P3_pension_mag7_trim_cascade",
+      "tier": 2,
+      "confidence": 0.55,
+      "text": "During Apr 2027 \u2013 Apr 2028 \u22653 major OECD funds beyond NBIM publicly\nannounce reduction of mega-cap-tech concentration to below benchmark,\nframed as risk management; \u22651 announcement coincident with a\nhyperscaler capex revision.\n",
+      "mechanism": "claim_5_double_loaded",
+      "window": {
+        "start": "2027-04-01",
+        "end": "2028-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "pension_underweight_count",
+            "parameters": {
+              "fund_tags": [
+                "oecd_major"
+              ],
+              "exclude_funds": [
+                "nbim"
+              ],
+              "min_announcements": 3,
+              "framing": "risk_management"
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "announcement_coincidence_required",
+            "parameters": {
+              "primary_event": "pension.underweight_announcement",
+              "other_event": "hyperscaler.capex_revision",
+              "window_days": 90
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "P4_geopolitical_asymmetry_us_first",
+      "tier": 2,
+      "confidence": 0.5,
+      "text": "US AI capex regime ruptures >6 months before comparable Chinese rupture\nduring Apr 2026 \u2013 Apr 2028.\n",
+      "mechanism": "sectoral_claim_d_buffering",
+      "window": {
+        "start": "2026-04-01",
+        "end": "2028-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "rupture_order_inverted",
+            "parameters": {
+              "us_series": "corporate_capex.aggregate.us",
+              "cn_series": "corporate_capex.aggregate.cn",
+              "margin_months_max": 3
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "synchronous_rupture",
+            "parameters": {
+              "us_series": "corporate_capex.aggregate.us",
+              "cn_series": "corporate_capex.aggregate.cn",
+              "window_months": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "P5_energy_realization_gap",
+      "tier": 1,
+      "confidence": 0.7,
+      "text": "Realized 2027 datacenter load in Dominion <50% of 47 GW contracted;\nERCOT energized large-load <40% of >233 GW queue.\n",
+      "mechanism": "sectoral_claim_a_stranded",
+      "window": {
+        "start": "2027-01-01",
+        "end": "2027-12-31"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "regional_load_above",
+            "parameters": {
+              "region": "dominion",
+              "threshold_gw": 25.0
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "regional_load_above",
+            "parameters": {
+              "region": "ercot",
+              "threshold_gw": 95.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "P6_reskilling_visible_failure",
+      "tier": 2,
+      "confidence": 0.6,
+      "text": "During Apr 2027 \u2013 Apr 2028 \u22651 major OECD reskilling program publicly\nidentified as failing: <25% transition rate to comparable-wage\nemployment within 18 months for cognitive-displacement participants.\n",
+      "mechanism": "claim_1_apparatus_1",
+      "window": {
+        "start": "2027-04-01",
+        "end": "2028-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "reskilling_outcomes_above",
+            "parameters": {
+              "programs": [
+                "eu_ai_skills_pact",
+                "uk_lifelong_learning",
+                "us_state_displacement"
+              ],
+              "threshold_pct": 0.4
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "no_published_evaluation",
+            "parameters": {
+              "programs": [
+                "eu_ai_skills_pact",
+                "uk_lifelong_learning",
+                "us_state_displacement"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "P7_credentialing_tightening",
+      "tier": 2,
+      "confidence": 0.7,
+      "text": "During Apr 2026 \u2013 Apr 2028 \u22653 major US credentialing bodies adopt\nformal rule changes that tighten gatekeeping.\n",
+      "mechanism": "sectoral_claim_e_credentialing",
+      "window": {
+        "start": "2026-04-01",
+        "end": "2028-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "credentialing_loosened",
+            "parameters": {
+              "min_bodies": 3
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "license_issuance_growth_above",
+            "parameters": {
+              "threshold_annualized_pct": 0.05,
+              "requirement_change": "unchanged_or_relaxed"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "P8_periphery_capital_reversal",
+      "tier": 2,
+      "confidence": 0.5,
+      "text": "During Apr 2027 \u2013 Apr 2028 \u22651 named periphery jurisdiction\n(UAE, Saudi, Vietnam, India) shows visible AI-attributed capital-flow\nreversal, before comparable center indicators.\n",
+      "mechanism": "sectoral_claim_f_periphery",
+      "window": {
+        "start": "2027-04-01",
+        "end": "2028-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "all_periphery_stable",
+            "parameters": {
+              "jurisdictions": [
+                "ae",
+                "sa",
+                "vn",
+                "in"
+              ],
+              "series": "capital_flows.fdi"
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "reversal_unrelated_to_ai",
+            "parameters": {
+              "jurisdictions": [
+                "ae",
+                "sa",
+                "vn",
+                "in"
+              ],
+              "attribution_threshold": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "P9_political_form_targeting",
+      "tier": 3,
+      "confidence": 0.4,
+      "text": "Post-April 2028, political mobilization around AI displacement targets\nrecognition-granting institutions over capital regulation.\n",
+      "mechanism": "sectoral_claim_g_recognition",
+      "window": {
+        "start": "2028-04-01",
+        "end": "2030-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "primary_targets_capital_regulation",
+            "parameters": {
+              "min_share": 0.5
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "no_displacement_political_formation",
+            "parameters": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "P10_pe_credentialed_acquisition",
+      "tier": 1,
+      "confidence": 0.7,
+      "text": "PE acquisition activity in credentialed-services sectors continues at\n>2024\u20132025 baseline rates through Apr 2026 \u2013 Apr 2028 with realized\nIRRs in 14\u201318% range.\n",
+      "mechanism": "claim_6_pe_form",
+      "window": {
+        "start": "2026-04-01",
+        "end": "2028-04-01"
+      },
+      "falsification": {
+        "type": "composite_or",
+        "conditions": [
+          {
+            "type": "predicate",
+            "predicate": "pe_acquisition_contracted",
+            "parameters": {
+              "sectors": [
+                "healthcare_services",
+                "dental_services",
+                "accounting_services",
+                "legal_services"
+              ],
+              "threshold_pct_change": -0.3
+            }
+          },
+          {
+            "type": "predicate",
+            "predicate": "corporate_practice_separation_broken",
+            "parameters": {
+              "min_jurisdictions": 1,
+              "divestiture_required": true
+            }
+          }
+        ]
+      },
+      "data_dependencies": [
+        "private_equity.deal_count",
+        "private_equity.deal_value",
+        "private_equity.exit_irr"
+      ]
+    }
+  ]
+}

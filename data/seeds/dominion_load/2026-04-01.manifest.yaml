@@ -1,0 +1,9 @@
+source_id: dominion_load
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  Dominion contracted datacenter load 47 GW (mid-2025); Dominion's own
+  internal forecast for 2046 is 16.6 GW — i.e., the gap the essay's
+  prediction P5 anticipates is already baked into the IRP scenarios.
+sources:
+  - https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2025-integrated-resource-plan-update.pdf

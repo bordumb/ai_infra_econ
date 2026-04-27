@@ -1,0 +1,28 @@
+political_indicators:
+  - id: heterodox_academy_governance
+    name: University governance change tracker
+    indicator_type: university_governance
+    source: "https://heterodoxacademy.org/"
+    cadence: monthly
+    tags: [recognition_institution]
+
+  - id: bar_ai_opinions
+    name: State bar AI ethics opinions
+    indicator_type: professional_association_rule
+    source: "aba+state_bar_aggregator"
+    cadence: ad_hoc
+    tags: [credentialing]
+
+  - id: gallup_media_trust
+    name: Gallup media-trust polling
+    indicator_type: media_trust_polling
+    source: "https://news.gallup.com/poll/trust-in-media.aspx"
+    cadence: annual
+    tags: [recognition_institution]
+
+  - id: ballotpedia_ai_platform
+    name: Ballotpedia AI policy platform tracker
+    indicator_type: election_platform
+    source: "https://ballotpedia.org/"
+    cadence: monthly
+    tags: [political_form]

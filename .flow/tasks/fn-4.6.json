@@ -1,0 +1,19 @@
+{
+  "assignee": "bordumbb@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-04-27T01:51:41.278351Z",
+  "created_at": "2026-04-27T01:19:35.930864Z",
+  "depends_on": [],
+  "epic": "fn-4",
+  "evidence": {
+    "completed_at": "2026-04-27T01:51:41Z",
+    "summary_file": "/tmp/done-fn-4.6.md",
+    "task": "fn-4.6"
+  },
+  "id": "fn-4.6",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-4.6.md",
+  "status": "done",
+  "title": "Adversarial / hostile data sources: Goldman + McKinsey + CBRE counter-evidence",
+  "updated_at": "2026-04-27T01:51:41.525111Z"
+}

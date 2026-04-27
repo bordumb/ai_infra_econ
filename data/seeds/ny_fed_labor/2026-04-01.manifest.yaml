@@ -1,0 +1,11 @@
+source_id: ny_fed_labor
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  NY Fed College Labor Market dashboard URL is unstable (returns HTML/404
+  inconsistently). Until we have a stable feed, manual quarterly seed of
+  the recent-graduate underemployment series — values transcribed from
+  the dashboard's published table. Approximate; values will need refresh
+  when NY Fed publishes new quarter.
+sources:
+  - https://www.newyorkfed.org/research/college-labor-market

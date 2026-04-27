@@ -1,0 +1,118 @@
+# Corporate entities tracked by the audit.
+# Adding a new entity = editing this file. No Python.
+#
+# `reporting.regime` selects the parser via data_sources.yaml. New regimes
+# require a parser (see src/ccaudit/data/parsers.py) registered under the
+# matching name.
+entities:
+  - id: msft
+    name: Microsoft Corporation
+    jurisdiction: us
+    ticker: MSFT
+    cik: "0000789019"
+    reporting:
+      regime: sec_edgar
+      filings: [10-K, 10-Q, 8-K]
+      fiscal_year_end: "06-30"
+      currency: USD
+    tags: [hyperscaler, big_four, ai_capex_tracked]
+
+  - id: googl
+    name: Alphabet Inc.
+    jurisdiction: us
+    ticker: GOOGL
+    cik: "0001652044"
+    reporting:
+      regime: sec_edgar
+      filings: [10-K, 10-Q, 8-K]
+      fiscal_year_end: "12-31"
+      currency: USD
+    tags: [hyperscaler, big_four, ai_capex_tracked]
+
+  - id: meta
+    name: Meta Platforms, Inc.
+    jurisdiction: us
+    ticker: META
+    cik: "0001326801"
+    reporting:
+      regime: sec_edgar
+      filings: [10-K, 10-Q, 8-K]
+      fiscal_year_end: "12-31"
+      currency: USD
+    tags: [hyperscaler, big_four, ai_capex_tracked]
+
+  - id: amzn
+    name: Amazon.com, Inc.
+    jurisdiction: us
+    ticker: AMZN
+    cik: "0001018724"
+    reporting:
+      regime: sec_edgar
+      filings: [10-K, 10-Q, 8-K]
+      fiscal_year_end: "12-31"
+      currency: USD
+    tags: [hyperscaler, big_four, ai_capex_tracked]
+
+  - id: baba
+    name: Alibaba Group Holding
+    jurisdiction: cn
+    cik: "0001577552"
+    listings:
+      - exchange: hkex
+        ticker: "9988"
+      - exchange: nyse
+        ticker: BABA
+    reporting:
+      regime: sec_foreign_private_issuer
+      filings: [20-F, 6-K]
+      fiscal_year_end: "03-31"
+      currency: CNY
+    tags: [chinese_big_tech, ai_capex_tracked]
+
+  - id: tencent
+    name: Tencent Holdings Limited
+    jurisdiction: cn
+    listings:
+      - exchange: hkex
+        ticker: "0700"
+    reporting:
+      regime: hkex_filing
+      filings: [annual_report, interim_report]
+      fiscal_year_end: "12-31"
+      currency: CNY
+    tags: [chinese_big_tech, ai_capex_tracked]
+
+  - id: bytedance
+    name: ByteDance Ltd.
+    jurisdiction: cn
+    listings: []
+    reporting:
+      regime: opaque
+      sources: [press_disclosures, leaked_filings, third_party_estimates]
+      currency: CNY
+    tags: [chinese_big_tech, ai_capex_tracked, private]
+    opacity_flag: true
+
+  - id: oracle
+    name: Oracle Corporation
+    jurisdiction: us
+    ticker: ORCL
+    cik: "0001341439"
+    reporting:
+      regime: sec_edgar
+      filings: [10-K, 10-Q]
+      fiscal_year_end: "05-31"
+      currency: USD
+    tags: [hyperscaler_adjacent, ai_capex_tracked]
+
+  - id: nvda
+    name: NVIDIA Corporation
+    jurisdiction: us
+    ticker: NVDA
+    cik: "0001045810"
+    reporting:
+      regime: sec_edgar
+      filings: [10-K, 10-Q]
+      fiscal_year_end: "01-31"
+      currency: USD
+    tags: [ai_supplier, ai_capex_tracked]

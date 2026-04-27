@@ -1,0 +1,12 @@
+source_id: hyperscaler_press_releases
+as_of: 2026-01-31
+curator: brian.s.deely@gmail.com
+notes: |
+  Initial historical anchor: Q4 2024 earnings cycle, January–February 2025.
+  All three explicitly framed capex as growth/AI build-out, not efficiency or
+  discipline. None constituted a >10% reduction; framing field set per
+  earnings-call commentary.
+sources:
+  - https://www.microsoft.com/en-us/Investor/earnings/FY-2025-Q2/press-release-webcast
+  - https://investor.atmeta.com/financials/quarterly-earnings/
+  - https://abc.xyz/investor/

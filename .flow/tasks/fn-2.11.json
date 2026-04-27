@@ -1,0 +1,28 @@
+{
+  "assignee": "bordumbb@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-04-27T02:06:24.706610Z",
+  "created_at": "2026-04-27T00:39:09.464229Z",
+  "depends_on": [
+    "fn-2.1",
+    "fn-2.4",
+    "fn-2.5",
+    "fn-2.6",
+    "fn-2.7",
+    "fn-2.8",
+    "fn-2.9",
+    "fn-2.10"
+  ],
+  "epic": "fn-2",
+  "evidence": {
+    "completed_at": "2026-04-27T02:08:21Z",
+    "summary_file": "/tmp/done-fn-2.11.md",
+    "task": "fn-2.11"
+  },
+  "id": "fn-2.11",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.11.md",
+  "status": "done",
+  "title": "Report v2 + justfile recipes (run-free, run-keyed, run-paid, run --strict, seed-status)",
+  "updated_at": "2026-04-27T02:08:21.715888Z"
+}

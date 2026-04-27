@@ -1,0 +1,19 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-04-27T03:16:47.624386Z",
+  "depends_on": [],
+  "epic": "fn-6",
+  "evidence": {
+    "completed_at": "2026-04-27T03:27:28Z",
+    "summary_file": "/tmp/done-fn-6.15.md",
+    "task": "fn-6.15"
+  },
+  "id": "fn-6.15",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-6.15.md",
+  "status": "done",
+  "title": "git_sha captures uncommitted state (count of modified files)",
+  "updated_at": "2026-04-27T03:27:28.623732Z"
+}

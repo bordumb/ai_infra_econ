@@ -1,0 +1,19 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-04-27T03:16:46.008877Z",
+  "depends_on": [],
+  "epic": "fn-6",
+  "evidence": {
+    "completed_at": "2026-04-27T03:27:26Z",
+    "summary_file": "/tmp/done-fn-6.8.md",
+    "task": "fn-6.8"
+  },
+  "id": "fn-6.8",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-6.8.md",
+  "status": "done",
+  "title": "End-to-end smoke: re-run just run, verify zero crashes, all artifacts produced",
+  "updated_at": "2026-04-27T03:27:26.705749Z"
+}

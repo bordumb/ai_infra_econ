@@ -1,0 +1,51 @@
+# The essay's named empirical anchors. The codebase periodically re-verifies
+# them and flags drift. Each anchor declares the live series (when one
+# exists) that should be compared against the essay-stated value.
+anchors:
+  - id: bain_revenue_gap
+    label: "Bain $800B/yr AI revenue gap (2025 estimate)"
+    essay_value: 800.0
+    units: usd_billions_per_year
+    as_of: 2025-09-01
+    live_series: null   # no live equivalent; manual seed required
+    citation: "Bain & Company, Technology Report 2025"
+
+  - id: pave_genz_share
+    label: "Pave Gen Z share of public tech workforce"
+    essay_value: 0.068
+    units: fraction
+    as_of: 2025-08-01
+    live_series: null   # Pave is paid; manual seed
+    citation: "Pave Workforce Insights, August 2025"
+
+  - id: bcc_22_25_cohort_decline
+    label: "Brynjolfsson-Chandar-Chen 22–25 cohort employment decline"
+    essay_value: -0.20
+    units: fraction
+    as_of: 2025-09-01
+    live_series: null
+    citation: "Brynjolfsson, Chandar, Chen (2025) Canaries in the Coal Mine"
+
+  - id: dominion_contracted_load
+    label: "Dominion contracted datacenter load"
+    essay_value: 47.0
+    units: gigawatts
+    as_of: 2025-06-01
+    live_series: grid.realized_load.dominion
+    live_column: load_gw
+    live_filter:
+      _kind: contracted   # only match the contracted-load row from the seed
+    live_aggregation: max
+    citation: "Dominion Energy IRP Update 2025"
+
+  - id: ercot_large_load_queue
+    label: "ERCOT large-load interconnection queue"
+    essay_value: 233.0
+    units: gigawatts
+    as_of: 2025-12-01
+    live_series: grid.realized_load.ercot
+    live_column: load_gw
+    live_filter:
+      _kind: queue_total
+    live_aggregation: max
+    citation: "ERCOT 2025 System Planning Update"

@@ -1,0 +1,16 @@
+[
+  {
+    "program": "taa_baseline",
+    "date": "2024-12-31",
+    "cohort_size": 50000,
+    "transition_rate": 0.22,
+    "measurement": "measured"
+  },
+  {
+    "program": "eu_ai_skills_pact",
+    "date": "2026-01-31",
+    "cohort_size": 12000,
+    "transition_rate": 0.18,
+    "measurement": "self_reported"
+  }
+]

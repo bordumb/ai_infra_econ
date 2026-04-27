@@ -1,0 +1,10 @@
+source_id: reskilling_outcomes
+as_of: 2026-03-15
+curator: brian.s.deely@gmail.com
+notes: |
+  TAA historical baseline (~22%) is the upper bound for measured outcome.
+  EU AI Skills Pact early reporting at 18% suggests Prediction 6 trajectory
+  is consistent with essay's expectation.
+sources:
+  - https://www.dol.gov/agencies/eta/tradeact
+  - https://digital-strategy.ec.europa.eu/en/policies/ai-pact

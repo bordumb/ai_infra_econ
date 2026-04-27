@@ -1,0 +1,73 @@
+# Quarterly average FX rates: usd_per_unit means 1 unit of <currency> = <rate> USD.
+# Manually maintained until live FX wiring lands. Recent quarterly averages.
+rates:
+  # CNY
+  - {currency: CNY, year: 2024, quarter: 1, usd_per_unit: 0.139}
+  - {currency: CNY, year: 2024, quarter: 2, usd_per_unit: 0.138}
+  - {currency: CNY, year: 2024, quarter: 3, usd_per_unit: 0.140}
+  - {currency: CNY, year: 2024, quarter: 4, usd_per_unit: 0.139}
+  - {currency: CNY, year: 2025, quarter: 1, usd_per_unit: 0.137}
+  - {currency: CNY, year: 2025, quarter: 2, usd_per_unit: 0.138}
+  - {currency: CNY, year: 2025, quarter: 3, usd_per_unit: 0.140}
+  - {currency: CNY, year: 2025, quarter: 4, usd_per_unit: 0.141}
+  - {currency: CNY, year: 2026, quarter: 1, usd_per_unit: 0.140}
+  # HKD
+  - {currency: HKD, year: 2024, quarter: 1, usd_per_unit: 0.128}
+  - {currency: HKD, year: 2024, quarter: 2, usd_per_unit: 0.128}
+  - {currency: HKD, year: 2024, quarter: 3, usd_per_unit: 0.128}
+  - {currency: HKD, year: 2024, quarter: 4, usd_per_unit: 0.129}
+  - {currency: HKD, year: 2025, quarter: 1, usd_per_unit: 0.128}
+  - {currency: HKD, year: 2025, quarter: 2, usd_per_unit: 0.128}
+  - {currency: HKD, year: 2025, quarter: 3, usd_per_unit: 0.128}
+  - {currency: HKD, year: 2025, quarter: 4, usd_per_unit: 0.128}
+  - {currency: HKD, year: 2026, quarter: 1, usd_per_unit: 0.128}
+  # JPY
+  - {currency: JPY, year: 2024, quarter: 1, usd_per_unit: 0.0067}
+  - {currency: JPY, year: 2024, quarter: 2, usd_per_unit: 0.0064}
+  - {currency: JPY, year: 2024, quarter: 3, usd_per_unit: 0.0066}
+  - {currency: JPY, year: 2024, quarter: 4, usd_per_unit: 0.0064}
+  - {currency: JPY, year: 2025, quarter: 1, usd_per_unit: 0.0067}
+  - {currency: JPY, year: 2025, quarter: 2, usd_per_unit: 0.0067}
+  - {currency: JPY, year: 2025, quarter: 3, usd_per_unit: 0.0066}
+  - {currency: JPY, year: 2025, quarter: 4, usd_per_unit: 0.0065}
+  - {currency: JPY, year: 2026, quarter: 1, usd_per_unit: 0.0066}
+  # EUR
+  - {currency: EUR, year: 2024, quarter: 1, usd_per_unit: 1.085}
+  - {currency: EUR, year: 2024, quarter: 2, usd_per_unit: 1.078}
+  - {currency: EUR, year: 2024, quarter: 3, usd_per_unit: 1.094}
+  - {currency: EUR, year: 2024, quarter: 4, usd_per_unit: 1.078}
+  - {currency: EUR, year: 2025, quarter: 1, usd_per_unit: 1.064}
+  - {currency: EUR, year: 2025, quarter: 2, usd_per_unit: 1.070}
+  - {currency: EUR, year: 2025, quarter: 3, usd_per_unit: 1.082}
+  - {currency: EUR, year: 2025, quarter: 4, usd_per_unit: 1.090}
+  - {currency: EUR, year: 2026, quarter: 1, usd_per_unit: 1.085}
+  # GBP
+  - {currency: GBP, year: 2024, quarter: 1, usd_per_unit: 1.265}
+  - {currency: GBP, year: 2024, quarter: 2, usd_per_unit: 1.260}
+  - {currency: GBP, year: 2024, quarter: 3, usd_per_unit: 1.293}
+  - {currency: GBP, year: 2024, quarter: 4, usd_per_unit: 1.270}
+  - {currency: GBP, year: 2025, quarter: 1, usd_per_unit: 1.244}
+  - {currency: GBP, year: 2025, quarter: 2, usd_per_unit: 1.248}
+  - {currency: GBP, year: 2025, quarter: 3, usd_per_unit: 1.275}
+  - {currency: GBP, year: 2025, quarter: 4, usd_per_unit: 1.288}
+  - {currency: GBP, year: 2026, quarter: 1, usd_per_unit: 1.282}
+  # NOK (NBIM)
+  - {currency: NOK, year: 2024, quarter: 1, usd_per_unit: 0.094}
+  - {currency: NOK, year: 2024, quarter: 2, usd_per_unit: 0.094}
+  - {currency: NOK, year: 2024, quarter: 3, usd_per_unit: 0.094}
+  - {currency: NOK, year: 2024, quarter: 4, usd_per_unit: 0.090}
+  - {currency: NOK, year: 2025, quarter: 1, usd_per_unit: 0.091}
+  - {currency: NOK, year: 2025, quarter: 2, usd_per_unit: 0.094}
+  - {currency: NOK, year: 2025, quarter: 3, usd_per_unit: 0.097}
+  - {currency: NOK, year: 2025, quarter: 4, usd_per_unit: 0.098}
+  - {currency: NOK, year: 2026, quarter: 1, usd_per_unit: 0.097}
+  # CAD (CPPIB/OTPP)
+  - {currency: CAD, year: 2024, quarter: 1, usd_per_unit: 0.738}
+  - {currency: CAD, year: 2024, quarter: 2, usd_per_unit: 0.731}
+  - {currency: CAD, year: 2024, quarter: 3, usd_per_unit: 0.737}
+  - {currency: CAD, year: 2024, quarter: 4, usd_per_unit: 0.713}
+  - {currency: CAD, year: 2025, quarter: 1, usd_per_unit: 0.700}
+  - {currency: CAD, year: 2025, quarter: 2, usd_per_unit: 0.730}
+  - {currency: CAD, year: 2025, quarter: 3, usd_per_unit: 0.725}
+  - {currency: CAD, year: 2025, quarter: 4, usd_per_unit: 0.715}
+  - {currency: CAD, year: 2026, quarter: 1, usd_per_unit: 0.720}

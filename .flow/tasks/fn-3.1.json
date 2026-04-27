@@ -1,0 +1,19 @@
+{
+  "assignee": "bordumbb@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-04-27T01:38:31.384338Z",
+  "created_at": "2026-04-27T00:59:48.863394Z",
+  "depends_on": [],
+  "epic": "fn-3",
+  "evidence": {
+    "completed_at": "2026-04-27T01:41:16Z",
+    "summary_file": "/tmp/done-fn-3.1.md",
+    "task": "fn-3.1"
+  },
+  "id": "fn-3.1",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-3.1.md",
+  "status": "done",
+  "title": "Window-aware predicate retrofit + empirical-anchor drift check",
+  "updated_at": "2026-04-27T01:41:17.139935Z"
+}

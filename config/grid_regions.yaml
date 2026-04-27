@@ -1,0 +1,36 @@
+grid_regions:
+  - id: pjm
+    name: PJM Interconnection
+    jurisdiction: us
+    capacity_auction_source: "https://www.pjm.com/markets-and-operations/rpm.aspx"
+    interconnection_queue_source: "https://www.pjm.com/planning/services-requests/interconnection-queues.aspx"
+    datacenter_load_forecast_source: "https://www.pjm.com/library/reports-notices/load-forecast-report.aspx"
+    contracted_load_gw: null
+    tags: [rto, datacenter_dense]
+
+  - id: ercot
+    name: ERCOT
+    jurisdiction: us-tx
+    capacity_auction_source: null
+    interconnection_queue_source: "https://www.ercot.com/gridinfo/resource"
+    datacenter_load_forecast_source: "https://www.ercot.com/gridinfo/load"
+    contracted_load_gw: 233.0
+    tags: [rto, datacenter_dense]
+
+  - id: miso
+    name: MISO
+    jurisdiction: us
+    capacity_auction_source: "https://www.misoenergy.org/markets-and-operations/RTO-Expansion-Plan/"
+    interconnection_queue_source: "https://www.misoenergy.org/planning/generator-interconnection/"
+    datacenter_load_forecast_source: null
+    contracted_load_gw: null
+    tags: [rto]
+
+  - id: dominion
+    name: Dominion Energy Virginia
+    jurisdiction: us-va
+    capacity_auction_source: null
+    interconnection_queue_source: "https://www.dominionenergy.com/projects-and-facilities"
+    datacenter_load_forecast_source: "https://www.dominionenergy.com/integrated-resource-plan"
+    contracted_load_gw: 47.0
+    tags: [iou, datacenter_dense]

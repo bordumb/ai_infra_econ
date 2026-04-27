@@ -1,0 +1,21 @@
+{
+  "assignee": "bordumbb@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-04-27T01:52:36.887100Z",
+  "created_at": "2026-04-27T00:39:09.228647Z",
+  "depends_on": [
+    "fn-2.1"
+  ],
+  "epic": "fn-2",
+  "evidence": {
+    "completed_at": "2026-04-27T01:54:18Z",
+    "summary_file": "/tmp/done-fn-2.10.md",
+    "task": "fn-2.10"
+  },
+  "id": "fn-2.10",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.10.md",
+  "status": "done",
+  "title": "Claims-posterior module: Bayesian update on six original claims",
+  "updated_at": "2026-04-27T01:54:18.758462Z"
+}

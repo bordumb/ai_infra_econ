@@ -1,0 +1,9 @@
+source_id: political_targeting
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  P9 (political form targeting) is Tier 3, post-April 2028. Empty seed
+  records that no AI-displacement political formation has crystallized as
+  of the snapshot date — which is itself the predicate's evidence
+  (no_displacement_political_formation will resolve once the window is open).
+sources: []

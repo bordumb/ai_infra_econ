@@ -1,0 +1,8 @@
+source_id: goldman_ai_capex_npv
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  Hostile / counter-evidence source. Captures the standard-NPV defense
+  of hyperscaler AI capex (anti-essay).
+sources:
+  - https://www.goldmansachs.com/insights/

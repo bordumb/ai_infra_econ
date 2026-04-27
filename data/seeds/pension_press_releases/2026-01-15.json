@@ -1,0 +1,10 @@
+[
+  {
+    "fund_id": "nbim",
+    "fund_tags": ["oecd_major", "sovereign_wealth"],
+    "date": "2025-09-15",
+    "framing": "risk_management",
+    "underweight_bps": 250,
+    "notes": "NBIM H2 2025 trim of mega-cap tech concentration; first major OECD fund to publicly underweight."
+  }
+]

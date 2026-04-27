@@ -1,0 +1,21 @@
+{
+  "assignee": "bordumbb@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-04-27T01:50:43.504224Z",
+  "created_at": "2026-04-27T00:59:56.096228Z",
+  "depends_on": [
+    "fn-3.2"
+  ],
+  "epic": "fn-3",
+  "evidence": {
+    "completed_at": "2026-04-27T01:50:43Z",
+    "summary_file": "/tmp/done-fn-3.5.md",
+    "task": "fn-3.5"
+  },
+  "id": "fn-3.5",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-3.5.md",
+  "status": "done",
+  "title": "Tencent + Chinese capex aggregate via HKEX manual + 6-K ifrs",
+  "updated_at": "2026-04-27T01:50:44.047703Z"
+}

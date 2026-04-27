@@ -1,0 +1,48 @@
+# Essay-stated coupling structure across the six original claims.
+# Each coupling: source claim's truth implies sink claim's truth at strength.
+# Derived from §1.4 (integration) and the Coda's cross-domain summary.
+couplings:
+  - source: claim_1_apparatus_1
+    sink: claim_3_autophagic_rosenzweig
+    strength: 0.8
+    rationale: Pipeline collapse is the channel through which cognitive-worker income contracts; that contraction is the autophagic mechanism.
+
+  - source: claim_2_signaling_inversion
+    sink: claim_3_autophagic_rosenzweig
+    strength: 0.6
+    rationale: Conspicuous-production overshoot drives K above the autophagic threshold.
+
+  - source: claim_3_autophagic_rosenzweig
+    sink: claim_4_hopf_irreversibility
+    strength: 0.7
+    rationale: Rosenzweig destabilization at the K_W threshold IS the qualitative transition claim_4 names.
+
+  - source: claim_4_hopf_irreversibility
+    sink: claim_6_pe_credentialed
+    strength: 0.6
+    rationale: Post-rupture credentialed-rent renomination is the institutional opportunity claim_6 PE positioning bets on.
+
+  - source: claim_3_autophagic_rosenzweig
+    sink: claim_5_double_loaded_pension
+    strength: 0.5
+    rationale: Autophagic wage suppression generates the liability-side pressure that makes the double-loaded contradiction bite.
+
+  - source: claim_1_apparatus_1
+    sink: claim_4_hopf_irreversibility
+    strength: 0.4
+    rationale: Pipeline collapse destroys the institutional capacity that would be required to return to the pre-bifurcation equilibrium.
+
+  - source: claim_5_double_loaded_pension
+    sink: claim_4_hopf_irreversibility
+    strength: 0.4
+    rationale: The pension-side political crisis is one of the institutional-destruction mechanisms that prevents return to the pre-rupture equilibrium.
+
+  - source: claim_2_signaling_inversion
+    sink: claim_5_double_loaded_pension
+    strength: 0.5
+    rationale: Pension asset-side dependency on mega-cap-tech multiples requires the conspicuous-production regime to continue; tightens the contradiction.
+
+  - source: claim_4_hopf_irreversibility
+    sink: claim_1_apparatus_1
+    strength: 0.3
+    rationale: Post-rupture institutional destruction further degrades the apprentice pipeline — closing the coupling loop.

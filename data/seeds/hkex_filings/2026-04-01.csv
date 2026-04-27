@@ -1,0 +1,2 @@
+entity_id,entity_tags,period_end,period_kind,capex,capex_usd,framing,filing_type
+tencent,"[chinese_big_tech,ai_capex_tracked]",2024-12-31,fiscal_year,86700000000,12053000000,growth,annual_report

@@ -1,0 +1,19 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-04-27T03:16:46.455368Z",
+  "depends_on": [],
+  "epic": "fn-6",
+  "evidence": {
+    "completed_at": "2026-04-27T03:27:26Z",
+    "summary_file": "/tmp/done-fn-6.10.md",
+    "task": "fn-6.10"
+  },
+  "id": "fn-6.10",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-6.10.md",
+  "status": "done",
+  "title": "Anchor-drift markdown split: verified-from-data section vs manual-verification section",
+  "updated_at": "2026-04-27T03:27:27.262856Z"
+}

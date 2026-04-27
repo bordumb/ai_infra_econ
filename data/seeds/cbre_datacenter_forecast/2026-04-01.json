@@ -1,0 +1,9 @@
+[
+  {
+    "region": "us",
+    "period_end": "2026-12-31",
+    "_kind": "datacenter_demand_forecast",
+    "claim": "US datacenter demand to exceed 80 GW absorption by 2027 (CBRE H1 2026)",
+    "source_url": "https://www.cbre.com/insights/reports/north-america-data-center-trends"
+  }
+]

@@ -1,0 +1,11 @@
+source_id: tencent_capex
+as_of: 2026-04-01
+curator: brian.s.deely@gmail.com
+notes: |
+  Tencent (0700.HK) standalone-quarterly capex from interim and annual
+  results announcements. CNY values rounded to nearest 100M; USD converted
+  at quarterly average rates from PBoC reference. Q4 2024 spike attributed
+  to Tencent's AI infrastructure build-out per their guidance.
+sources:
+  - https://www.tencent.com/en-us/investors/financial-news.html
+  - https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0319/2025031902052.pdf

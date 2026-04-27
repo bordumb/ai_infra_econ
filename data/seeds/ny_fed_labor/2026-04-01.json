@@ -1,0 +1,20 @@
+[
+  {"series_name": "labor.recent_grad_underemployment",
+   "date": "2024-09-30", "value": 0.422,
+   "_kind": "fred_LNS14000031_quarterly_proxy"},
+  {"series_name": "labor.recent_grad_underemployment",
+   "date": "2024-12-31", "value": 0.425,
+   "_kind": "fred_LNS14000031_quarterly_proxy"},
+  {"series_name": "labor.recent_grad_underemployment",
+   "date": "2025-03-31", "value": 0.430,
+   "_kind": "fred_LNS14000031_quarterly_proxy"},
+  {"series_name": "labor.recent_grad_underemployment",
+   "date": "2025-06-30", "value": 0.435,
+   "_kind": "fred_LNS14000031_quarterly_proxy"},
+  {"series_name": "labor.recent_grad_underemployment",
+   "date": "2025-09-30", "value": 0.428,
+   "_kind": "fred_LNS14000031_quarterly_proxy"},
+  {"series_name": "labor.recent_grad_underemployment",
+   "date": "2025-12-31", "value": 0.425,
+   "_kind": "fred_LNS14000031_quarterly_proxy"}
+]

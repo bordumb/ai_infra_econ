@@ -1,0 +1,7 @@
+# Cognitive-worker definition for W(t) — adversarially testable.
+cognitive_socs:
+  - "13"   # Business and Financial Operations
+  - "15"   # Computer and Mathematical
+# Optional: add 17 (Architecture/Engineering) or 25 (Education) under sensitivity sweep.
+deflator_series_id: CPIAUCSL
+cpi_base_year: 2020

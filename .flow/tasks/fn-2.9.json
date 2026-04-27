@@ -1,0 +1,21 @@
+{
+  "assignee": "bordumbb@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-04-27T01:51:41.767362Z",
+  "created_at": "2026-04-27T00:39:08.993162Z",
+  "depends_on": [
+    "fn-2.1"
+  ],
+  "epic": "fn-2",
+  "evidence": {
+    "completed_at": "2026-04-27T01:52:36Z",
+    "summary_file": "/tmp/done-fn-2.9.md",
+    "task": "fn-2.9"
+  },
+  "id": "fn-2.9",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.9.md",
+  "status": "done",
+  "title": "Wire orphans: Sobol sensitivity + Bayesian model comparison into CLI and report",
+  "updated_at": "2026-04-27T01:52:36.591403Z"
+}

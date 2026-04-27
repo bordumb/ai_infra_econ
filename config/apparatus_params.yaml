@@ -1,0 +1,65 @@
+# Default parameter ranges for apparatus stress sweeps.
+candidate_ecology_models:
+  - rosenzweig_macarthur
+  - lotka_volterra
+  - ratio_dependent
+  - macarthur_consumer_resource
+  - goodwin
+  - wang_hu
+
+sweeps:
+  - apparatus: channel
+    fixed:
+      kappa: 0.5
+      c0: 0.0
+      promotion_baseline: 0.45
+    ranges:
+      - name: alpha
+        low: 0.0
+        high: 0.95
+        log: false
+        points: 96
+      - name: variance_floor
+        low: 0.01
+        high: 1.0
+        log: true
+        points: 21
+    notes: |
+      Sweep substitution intensity alpha and the residual-variance floor.
+      Identify regions where promotion rate stays >= baseline despite high alpha.
+
+  - apparatus: ecology
+    fixed:
+      r: 1.0
+      a: 0.5
+      h: 0.6
+      b: 0.4
+      m: 0.2
+    ranges:
+      - name: K_W
+        low: 0.5
+        high: 30.0
+        log: true
+        points: 41
+    notes: |
+      Sweep prey carrying capacity to find Hopf bifurcation. Threshold predicted
+      at K_W > 1/(ah) + 2 W*. Alternative ecology RHS variants must be exercised
+      in goodness_of_fit_comparison against same empirical series.
+
+  - apparatus: coupling
+    fixed:
+      sigma_coupling: 0.3
+    ranges:
+      - name: alpha
+        low: 0.0
+        high: 0.9
+        log: false
+        points: 19
+      - name: K_W
+        low: 0.5
+        high: 25.0
+        log: true
+        points: 21
+    notes: |
+      Joint Apparatus-1 + Apparatus-2 sweep. Test whether coupling produces
+      qualitatively new behavior vs additive composition of individual sweeps.

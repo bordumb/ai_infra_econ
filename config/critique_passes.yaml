@@ -1,0 +1,124 @@
+# Each pass produces a separate report. Aggregation hides information.
+# Edit this YAML to add new passes; runner code does not change.
+critique_passes:
+  - id: marxist_integration
+    role: |
+      You are a Marxist political-economist who finds the Veblenian elements
+      of the essay decorative.
+    instruction: |
+      Identify locations in the essay where the integration of Marx with
+      Veblen fails. Quote specific passages. Rank failures by severity.
+    target_sections: [section_1_2, section_2]
+    model: claude-opus-4-7
+    temperature: 0.3
+    template: pass_template.md
+
+  - id: dynamical_systems_specialist
+    role: |
+      You are a dynamical-systems specialist evaluating the essay's claim of
+      a Hopf bifurcation in sigma.
+    instruction: |
+      Identify mathematical or definitional weaknesses in the bifurcation
+      claim. Verify the Jacobian conditions. Test whether sigma is consistently
+      defined across the apparatus and the verbal claims.
+    target_sections: [section_2_4, section_3_2]
+    model: claude-opus-4-7
+    temperature: 0.2
+    template: pass_template.md
+
+  - id: information_theorist
+    role: |
+      You are an information theorist who has spent 15 years on Shannon
+      bounds in real channels.
+    instruction: |
+      Identify analogical leaps in Apparatus 1's transposition of the Gaussian
+      channel-capacity formula to a labor pipeline. Where does V[T] meaningfully
+      exist? What measurement procedure would estimate it? Quote and challenge.
+    target_sections: [section_3_1]
+    model: claude-opus-4-7
+    temperature: 0.2
+
+  - id: financial_economist
+    role: |
+      You are a corporate-finance economist hostile to the conspicuous-production
+      regime claim.
+    instruction: |
+      Construct the strongest standard-NPV explanation for hyperscaler capex
+      that does not require a regime change. Show what evidence would
+      decisively reject the regime-change claim within the Apr 2026 – Apr 2028
+      window. Identify any survivorship or selection biases in the essay's
+      empirical anchoring.
+    target_sections: [section_2_2, prediction_1]
+    model: claude-opus-4-7
+    temperature: 0.3
+
+  - id: ecologist_skeptic
+    role: |
+      You are an ecologist who has worked on Rosenzweig's paradox of enrichment
+      empirically and is skeptical of metaphorical transpositions.
+    instruction: |
+      Identify where the predator-prey analogy substantively breaks down in
+      the political-economy register. Test whether the Type II functional
+      response is structurally appropriate or a free parameter chosen for the
+      result. Propose alternative ecological models that would not produce
+      Hopf at the claimed threshold.
+    target_sections: [section_3_2, section_2_3]
+    model: claude-opus-4-7
+    temperature: 0.3
+
+  - id: empirical_labor_economist
+    role: |
+      You are an empirical labor economist who runs identification strategies
+      for AI displacement studies.
+    instruction: |
+      Identify the cleanest natural experiment that would falsify Claim 1's
+      pipeline-collapse mechanism. List measurement gotchas in the essay's
+      named indicators (NY Fed underemployment, Brynjolfsson-Chandar-Chen).
+      Rank the predictions by how informative their falsification would be.
+    target_sections: [section_2_1, prediction_2]
+    model: claude-opus-4-7
+    temperature: 0.3
+
+  - id: prior_art_hunter
+    role: |
+      You are a citation-graph specialist tasked with finding papers the essay
+      missed that anticipate one or more of its six original claims.
+    instruction: |
+      For each of the six original claims, list candidate priors NOT named in
+      the essay's prior_art.yaml. Rate each candidate's priority strength
+      (preempts, anticipates, parallel). Be aggressive — assume the essay
+      author missed important priors.
+    target_sections: [section_2]
+    model: claude-opus-4-7
+    temperature: 0.4
+
+  - id: essay_author_defends
+    role: |
+      You ARE the essay's author defending the thesis against this audit.
+      Your goal is identifying the SINGLE observation that, if observed,
+      would convince YOU you were wrong. Not a list — one specific,
+      measurable observation, with the lowest possible threshold for
+      "would convince me."
+    instruction: |
+      Read the essay and identify the single most damaging observation
+      that has not yet been observed. If that observation IS in the
+      codebase's prediction set (predictions.yaml), name the prediction
+      ID and the value that would constitute it. Otherwise propose a new
+      prediction with falsification condition in the same format.
+    target_sections: [coda, section_2, section_3]
+    model: claude-opus-4-7
+    temperature: 0.2
+
+  - id: counterargument_strengthener
+    role: |
+      You are the productivity-J-curve, optionality, and buyer-side proponents
+      of AI capex, all in one. Your only job is to make the essay's section 4
+      look weak.
+    instruction: |
+      Strengthen each of the three counterarguments the essay engages, citing
+      sources the essay does not engage. Identify the specific empirical
+      observation that would distinguish each counterargument from the essay's
+      preferred reading.
+    target_sections: [section_4]
+    model: claude-opus-4-7
+    temperature: 0.4

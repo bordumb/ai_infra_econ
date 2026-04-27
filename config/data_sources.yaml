@@ -1,0 +1,410 @@
+# Master source registry. Each source declares the named series it produces;
+# predictions reference series by name. Cross-reference enforced in config.py.
+data_sources:
+  - id: sec_edgar
+    tier: free
+    bias: neutral
+    series:
+      - corporate_capex.quarterly
+      - corporate_capex.aggregate.us
+    parser: sec_edgar_capex
+    cadence: quarterly
+    method: http_get
+    regime: sec_edgar
+    target_kind: entity
+    entity_url_template: "https://data.sec.gov/api/xbrl/companyconcept/CIK{cik}/us-gaap/{concept}.json"
+    concepts:
+      - PaymentsToAcquirePropertyPlantAndEquipment
+    user_agent_env: SEC_USER_AGENT
+    headers:
+      Accept: "application/json"
+    parser_spec:
+      capex_concept: "PaymentsToAcquirePropertyPlantAndEquipment"
+      forms_keep: ["10-Q", "10-K"]
+    natural_key: [entity_id, period_end]
+    known_biases:
+      - "lagging filings (10-Q ~45 days, 10-K ~60 days)"
+      - "10-K reports YTD or fiscal-year capex; mixing with 10-Q QoQ misleading"
+      - "restatements: same period_end may appear in multiple accessions"
+    cost_tier: free
+    tags: [us_equity, regulatory_filings]
+
+  - id: sec_edgar_ifrs
+    tier: free
+    bias: neutral
+    series:
+      - corporate_capex.quarterly
+    parser: sec_edgar_capex
+    cadence: quarterly
+    method: http_get
+    regime: sec_foreign_private_issuer
+    target_kind: entity
+    entity_url_template: "https://data.sec.gov/api/xbrl/companyconcept/CIK{cik}/ifrs-full/{concept}.json"
+    # BABA's actual XBRL concept (verified from companyfacts) is
+    # `PurchaseOfPropertyPlantAndEquipment` (no suffix). Falls back to the
+    # longer name as a second concept; whichever returns data wins.
+    concepts:
+      - PurchaseOfPropertyPlantAndEquipment
+      - PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities
+    user_agent_env: SEC_USER_AGENT
+    headers:
+      Accept: "application/json"
+    parser_spec:
+      taxonomy: ifrs-full
+      forms_keep: ["20-F", "6-K"]
+    natural_key: [entity_id, period_end]
+    cost_tier: free
+    tags: [foreign_private_issuer, regulatory_filings]
+
+  - id: hkex_filings
+    tier: manual
+    bias: neutral
+    series:
+      - corporate_capex.quarterly
+    parser: generic_csv_seed
+    cadence: quarterly
+    method: manual
+    parser_spec:
+      schema: CapexRecord
+    natural_key: [entity_id, period_end]
+    known_biases:
+      - "interim reports semi-annual; quarterly capex inferred via PDF extraction"
+      - "no XBRL; manual seed only for HK-only listings"
+    cost_tier: free
+    tags: [hk_equity, regulatory_filings, manual_seed]
+
+  - id: yahoo_equity
+    tier: free
+    bias: neutral
+    series:
+      - equity_multiples.forward_pe
+      - equity_multiples.spot_price
+    parser: yfinance_quotes
+    cadence: daily
+    method: http_get
+    regime: yahoo_equity
+    target_kind: entity
+    entity_url_template: "yfinance://{ticker}"
+    natural_key: [entity_id, date]
+    known_biases:
+      - "consensus PE may use stale forecasts during regime change"
+      - "yfinance crumb-gating; lib handles via cookie + browser impersonation"
+    cost_tier: free
+    tags: [equity_market]
+
+  - id: ny_fed_labor
+    tier: manual
+    bias: neutral
+    series:
+      - labor.recent_grad_underemployment
+      - labor.entry_cohort_employment
+      - labor.senior_cohort_employment
+    parser: generic_csv_seed
+    cadence: quarterly
+    method: manual
+    parser_spec:
+      schema: GenericRecord
+    natural_key: [series_name, period_end]
+    known_biases:
+      - "definition of underemployment changes infrequently; check footnotes"
+      - "live URL has been unstable; tier=manual until a stable feed lands"
+    cost_tier: free
+    tags: [labor_market]
+
+  - id: bls_wage_bill
+    tier: keyed
+    bias: neutral
+    series:
+      - labor.wage_bill.soc13
+      - labor.wage_bill.soc15
+      - labor.wage_bill.cognitive_total
+    parser: bls_qcew
+    cadence: quarterly
+    url: "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+    method: http_post
+    auth_env: BLS_API_KEY
+    natural_key: [series_name, period_end]
+    known_biases:
+      - "QCEW employment counts; OEWS wages; CPI deflator applied"
+      - "cognitive worker definition (SOC 13+15) is itself adversarially testable"
+    cost_tier: free
+    tags: [labor_market]
+
+  - id: nbim_holdings
+    tier: free
+    bias: neutral
+    series:
+      - pension_holdings.nbim
+    parser: nbim_annual_report
+    cadence: annual
+    url: "https://www.nbim.no/en/news-and-insights/reports/"
+    method: http_get
+    natural_key: [fund_id, as_of, issuer_id]
+    known_biases:
+      - "annual full-holdings spreadsheet; URL pattern varies year-to-year"
+      - "lookthrough holdings only; derivatives reported separately"
+    cost_tier: free
+    tags: [pension, sovereign_wealth]
+
+  - id: imf_cdis_fdi
+    tier: free
+    bias: neutral
+    series:
+      - capital_flows.fdi
+    parser: imf_cdis_sdmx
+    cadence: annual
+    regime: imf_cdis
+    target_kind: jurisdiction
+    entity_url_template: "https://sdmxcentral.imf.org/ws/public/sdmxapi/rest/data/CDIS/A.{jurisdiction_id}.IDXP_BP6_USD?format=jsondata&startPeriod=2018"
+    natural_key: [jurisdiction, period_end]
+    known_biases:
+      - "annual frequency limits early-warning"
+      - "round-tripping inflates Gulf and SE Asia FDI"
+    cost_tier: free
+    tags: [capital_flows]
+
+  - id: pjm_loadforecast
+    tier: free
+    bias: neutral
+    series:
+      - grid.contracted_load.pjm
+    parser: pjm_load_xlsx
+    cadence: annual
+    url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf"
+    method: http_get
+    natural_key: [region, period_end]
+    known_biases:
+      - "load forecast scenarios — pick high/mid/low explicitly"
+    cost_tier: free
+    tags: [energy_grid]
+
+  - id: ercot_load
+    tier: manual
+    bias: neutral
+    series:
+      - grid.contracted_load.ercot
+      - grid.realized_load.ercot
+    parser: generic_csv_seed
+    cadence: monthly
+    method: manual
+    parser_spec:
+      schema: GridRealizedLoad
+    natural_key: [region, period_end]
+    known_biases:
+      - "ERCOT large-load queue published only in board PDFs; manual seed required"
+    cost_tier: free
+    tags: [energy_grid, manual_seed]
+
+  - id: dominion_load
+    tier: manual
+    bias: neutral
+    series:
+      - grid.contracted_load.dominion
+      - grid.realized_load.dominion
+    parser: generic_csv_seed
+    cadence: annual
+    method: manual
+    parser_spec:
+      schema: GridRealizedLoad
+    natural_key: [region, period_end]
+    known_biases:
+      - "Dominion attrition assumption baked into IRP scenarios"
+      - "PDF extraction (parser: dominion_irp_pdf) is preserved in code but unbound: aggregate/MW-as-GW artifacts produced 982 GW false alarms. Manual seed is canonical until the extractor is hardened."
+    cost_tier: free
+    tags: [energy_grid, manual_seed]
+
+  - id: pitchbook_pe
+    tier: paid
+    bias: neutral
+    series:
+      - private_equity.deal_count
+      - private_equity.deal_value
+      - private_equity.exit_irr
+    parser: pitchbook_csv
+    cadence: quarterly
+    url: "https://api.pitchbook.com/"
+    method: http_get
+    auth_env: PITCHBOOK_API_KEY
+    natural_key: [sector, year]
+    known_biases:
+      - "Pitchbook coverage uneven for sub-$100M deals"
+    cost_tier: paid
+    tags: [private_equity]
+
+  - id: sec_form_d
+    tier: free
+    bias: neutral
+    series:
+      - private_equity.deal_count
+    parser: sec_form_d
+    cadence: quarterly
+    url: "https://efts.sec.gov/LATEST/search-index?forms=D"
+    method: http_get
+    user_agent_env: SEC_USER_AGENT
+    natural_key: [sector, year]
+    known_biases:
+      - "Form D is partial PE substitute; only registered offerings"
+    cost_tier: free
+    tags: [private_equity]
+
+  - id: aba_state_bar_aggregator
+    tier: manual
+    bias: neutral
+    series:
+      - credentialing.rule_changes
+      - credentialing.license_issuance
+    parser: generic_csv_seed
+    cadence: ad_hoc
+    method: manual
+    parser_spec:
+      schema: CredentialingRuleChange
+    natural_key: [body_id, date]
+    cost_tier: free
+    tags: [credentialing, manual_seed]
+
+  - id: hyperscaler_press_releases
+    tier: manual
+    bias: neutral
+    series:
+      - hyperscaler.capex_revision
+      - earnings_calls.framing
+    parser: generic_csv_seed
+    cadence: ad_hoc
+    method: manual
+    parser_spec:
+      schema: HyperscalerCapexRevision
+    natural_key: [entity_id, date]
+    known_biases:
+      - "framing classification requires LLM-extraction of transcript text"
+    cost_tier: free
+    tags: [press, hyperscaler, manual_seed]
+
+  - id: pension_press_releases
+    tier: manual
+    bias: neutral
+    series:
+      - pension.underweight_announcement
+    parser: generic_csv_seed
+    cadence: ad_hoc
+    method: manual
+    parser_spec:
+      schema: PensionUnderweightAnnouncement
+    natural_key: [fund_id, date]
+    cost_tier: free
+    tags: [press, pension, manual_seed]
+
+  - id: tencent_capex
+    tier: manual
+    bias: neutral
+    series:
+      - corporate_capex.quarterly
+    parser: generic_csv_seed
+    cadence: quarterly
+    method: manual
+    parser_spec:
+      schema: CapexRecord
+    natural_key: [entity_id, period_end]
+    cost_tier: free
+    tags: [chinese_big_tech, manual_seed]
+
+  - id: reskilling_outcomes
+    tier: manual
+    bias: neutral
+    series:
+      - reskilling.outcomes
+    parser: generic_csv_seed
+    cadence: annual
+    method: manual
+    parser_spec:
+      schema: ReskillingOutcome
+    natural_key: [program, date]
+    cost_tier: free
+    tags: [labor_market, manual_seed]
+
+  - id: earnings_call_transcripts
+    tier: manual
+    bias: neutral
+    series:
+      - earnings_calls.transcripts
+    parser: generic_csv_seed
+    cadence: quarterly
+    method: manual
+    parser_spec:
+      schema: EarningsCallRecord
+    natural_key: [entity_id, fiscal_quarter]
+    cost_tier: free
+    tags: [press, hyperscaler, manual_seed]
+
+  - id: regulatory_cpom_actions
+    tier: manual
+    bias: neutral
+    series:
+      - regulatory.cpom_actions
+    parser: generic_csv_seed
+    cadence: ad_hoc
+    method: manual
+    parser_spec:
+      schema: GenericRecord
+    natural_key: [jurisdiction, date]
+    cost_tier: free
+    tags: [private_equity, regulatory, manual_seed]
+
+  - id: political_targeting
+    tier: manual
+    bias: neutral
+    series:
+      - political.targeting
+    parser: generic_csv_seed
+    cadence: ad_hoc
+    method: manual
+    parser_spec:
+      schema: PoliticalTargetingObservation
+    natural_key: [formation, date]
+    cost_tier: free
+    tags: [political, manual_seed]
+
+  # ---- Hostile / counter-evidence sources (fn-4.6) ----
+
+  - id: goldman_ai_capex_npv
+    tier: hostile
+    bias: anti_essay
+    series:
+      - counter_evidence.capex_npv.goldman
+    parser: generic_csv_seed
+    cadence: quarterly
+    method: manual
+    parser_spec:
+      schema: GenericRecord
+    natural_key: [entity_id, period_end]
+    known_biases:
+      - "Goldman is paid by firms it covers; structural conflict"
+    cost_tier: free
+    tags: [counter_evidence, manual_seed]
+
+  - id: mckinsey_productivity_jcurve
+    tier: hostile
+    bias: anti_essay
+    series:
+      - counter_evidence.productivity.mckinsey
+    parser: generic_csv_seed
+    cadence: ad_hoc
+    method: manual
+    parser_spec:
+      schema: GenericRecord
+    natural_key: [study_id, date]
+    cost_tier: free
+    tags: [counter_evidence, manual_seed]
+
+  - id: cbre_datacenter_forecast
+    tier: hostile
+    bias: anti_essay
+    series:
+      - counter_evidence.datacenter.cbre
+    parser: generic_csv_seed
+    cadence: ad_hoc
+    method: manual
+    parser_spec:
+      schema: GenericRecord
+    natural_key: [region, period_end]
+    cost_tier: free
+    tags: [counter_evidence, manual_seed]

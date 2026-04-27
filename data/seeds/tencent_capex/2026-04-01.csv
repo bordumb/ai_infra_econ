@@ -1,0 +1,9 @@
+entity_id,entity_tags,period_end,period_kind,capex,capex_usd,framing,filing_type
+tencent,"[chinese_big_tech,ai_capex_tracked]",2024-03-31,fiscal_quarter,15600000000,2174000000,growth,interim_report
+tencent,"[chinese_big_tech,ai_capex_tracked]",2024-06-30,fiscal_quarter,17500000000,2415000000,growth,interim_report
+tencent,"[chinese_big_tech,ai_capex_tracked]",2024-09-30,fiscal_quarter,17000000000,2380000000,growth,interim_report
+tencent,"[chinese_big_tech,ai_capex_tracked]",2024-12-31,fiscal_quarter,36600000000,5087000000,growth,annual_report
+tencent,"[chinese_big_tech,ai_capex_tracked]",2025-03-31,fiscal_quarter,27500000000,3768000000,growth,interim_report
+tencent,"[chinese_big_tech,ai_capex_tracked]",2025-06-30,fiscal_quarter,19100000000,2636000000,growth,interim_report
+tencent,"[chinese_big_tech,ai_capex_tracked]",2025-09-30,fiscal_quarter,18800000000,2632000000,growth,interim_report
+tencent,"[chinese_big_tech,ai_capex_tracked]",2025-12-31,fiscal_quarter,24900000000,3511000000,growth,annual_report

@@ -17,6 +17,65 @@ The artifacts under audit live in `docs/essays/`:
 
 ## What the infrastructure does
 
+```mermaid
+flowchart TD
+    Essay[/"Essay under audit
+    docs/essays/revised_essay.md"/]
+    Configs[("config/
+    predictions · claims
+    anchors · priors")]
+    Sources["Public data sources
+    SEC EDGAR · NY Fed · BLS
+    IEA · utility filings · NBIM"]
+    Seeds[("data/seeds/
+    manual corpora")]
+
+    Sources --> Ingest
+    Seeds --> Ingest
+    Ingest --> Store[("DuckDB
+    series store")]
+
+    Configs --> Score
+    Configs --> Anchors
+    Configs --> Critique
+    Configs --> PriorArt
+    Essay --> Critique
+    Essay --> PriorArt
+    Store --> Score
+    Store --> Anchors
+
+    Score["1. Score predictions
+    predicates → verdict
+    falsified / unscoreable / not"]
+    Anchors["2. Anchor drift
+    essay numbers vs live series"]
+    Critique["3. Red-team passes
+    8 hostile LLM lenses
+    via Anthropic"]
+    PriorArt["4. Prior-art audit
+    OpenAlex citation graph
+    + LLM priority scoring"]
+
+    Score --> Claims["5. Bayesian claim update
+    killshot register
+    P(claim wrong)"]
+
+    Score --> Report
+    Anchors --> Report
+    Critique --> Report
+    PriorArt --> Report
+    Claims --> Report
+
+    Report[/"artifacts/quarterly_report.md
+    + history snapshot"/]
+    Report -. diff successive runs .-> Report
+
+    classDef input fill:#fef3c7,stroke:#d97706
+    classDef output fill:#d1fae5,stroke:#059669
+    class Essay,Configs,Sources,Seeds input
+    class Report output
+```
+
 The pipeline produces, on every run, a single quarterly report
 (`artifacts/quarterly_report.md`) that holds the essay accountable along five
 independent axes:

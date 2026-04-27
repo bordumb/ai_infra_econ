@@ -1,0 +1,200 @@
+[
+  {
+    "step": "check-config",
+    "seconds": 0.55,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "prereg-snapshot",
+    "seconds": 0.54,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "essay-snapshot",
+    "seconds": 0.54,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "essay-diff",
+    "seconds": 0.52,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "ingest",
+    "seconds": 17.26,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "aggregate",
+    "seconds": 0.87,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "score",
+    "seconds": 0.82,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "anchors-verify",
+    "seconds": 0.75,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "prereg-diff",
+    "seconds": 0.6,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "baselines",
+    "seconds": 0.79,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "calibration",
+    "seconds": 0.75,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "multi-comp",
+    "seconds": 0.76,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "claims-update",
+    "seconds": 0.79,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "claims-coherence",
+    "seconds": 0.51,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "ratchet-propose",
+    "seconds": 0.78,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "stress-channel",
+    "seconds": 0.71,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "stress-ecology",
+    "seconds": 1.89,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "stress-coupling",
+    "seconds": 11.24,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "sensitivity-channel",
+    "seconds": 1.12,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "sensitivity-ecology",
+    "seconds": 6.71,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "goodness-of-fit",
+    "seconds": 299.76,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "apparatus-adequacy",
+    "seconds": 0.58,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "framing-classify",
+    "seconds": 5.38,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "predictions-drilldown",
+    "seconds": 0.79,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "critique",
+    "seconds": 206.36,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "delta-audit",
+    "seconds": 114.74,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "prior-art",
+    "seconds": 10.22,
+    "exit_code": 1,
+    "ok": true
+  },
+  {
+    "step": "prior-art-merge",
+    "seconds": 0.56,
+    "exit_code": 1,
+    "ok": true
+  },
+  {
+    "step": "mechanisms-verify",
+    "seconds": 1.02,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "report",
+    "seconds": 0.54,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "index",
+    "seconds": 0.53,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "history-snapshot",
+    "seconds": 0.56,
+    "exit_code": 0,
+    "ok": true
+  },
+  {
+    "step": "history-prune",
+    "seconds": 0.55,
+    "exit_code": 0,
+    "ok": true
+  }
+]

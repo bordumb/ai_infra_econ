@@ -1,0 +1,66 @@
+{
+  "essay": {
+    "brier": 0.13833333333333334,
+    "n_scored": 3,
+    "per_prediction": {
+      "P1_hyperscaler_capex_revision": null,
+      "P2_entry_cohort_underemployment": 0.35,
+      "P3_pension_mag7_trim_cascade": 0.44999999999999996,
+      "P4_geopolitical_asymmetry_us_first": null,
+      "P5_energy_realization_gap": 0.30000000000000004,
+      "P6_reskilling_visible_failure": null,
+      "P7_credentialing_tightening": null,
+      "P8_periphery_capital_reversal": null,
+      "P9_political_form_targeting": null,
+      "P10_pe_credentialed_acquisition": null
+    }
+  },
+  "random": {
+    "brier": 0.16171109814182985,
+    "n_scored": 3,
+    "per_prediction": {
+      "P1_hyperscaler_capex_revision": null,
+      "P2_entry_cohort_underemployment": 0.6394267984578837,
+      "P3_pension_mag7_trim_cascade": 0.025010755222666936,
+      "P4_geopolitical_asymmetry_us_first": null,
+      "P5_energy_realization_gap": 0.27502931836911926,
+      "P6_reskilling_visible_failure": null,
+      "P7_credentialing_tightening": null,
+      "P8_periphery_capital_reversal": null,
+      "P9_political_form_targeting": null,
+      "P10_pe_credentialed_acquisition": null
+    }
+  },
+  "coin_toss": {
+    "brier": 0.25,
+    "n_scored": 3,
+    "per_prediction": {
+      "P1_hyperscaler_capex_revision": null,
+      "P2_entry_cohort_underemployment": 0.5,
+      "P3_pension_mag7_trim_cascade": 0.5,
+      "P4_geopolitical_asymmetry_us_first": null,
+      "P5_energy_realization_gap": 0.5,
+      "P6_reskilling_visible_failure": null,
+      "P7_credentialing_tightening": null,
+      "P8_periphery_capital_reversal": null,
+      "P9_political_form_targeting": null,
+      "P10_pe_credentialed_acquisition": null
+    }
+  },
+  "persistence": {
+    "brier": 0.25,
+    "n_scored": 3,
+    "per_prediction": {
+      "P1_hyperscaler_capex_revision": null,
+      "P2_entry_cohort_underemployment": 0.5,
+      "P3_pension_mag7_trim_cascade": 0.5,
+      "P4_geopolitical_asymmetry_us_first": null,
+      "P5_energy_realization_gap": 0.5,
+      "P6_reskilling_visible_failure": null,
+      "P7_credentialing_tightening": null,
+      "P8_periphery_capital_reversal": null,
+      "P9_political_form_targeting": null,
+      "P10_pe_credentialed_acquisition": null
+    }
+  }
+}

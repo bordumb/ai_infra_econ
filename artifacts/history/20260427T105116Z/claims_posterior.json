@@ -1,0 +1,70 @@
+[
+  {
+    "claim_id": "claim_1_apparatus_1",
+    "label": "Encoder-input collapse + no-go theorem against reskilling",
+    "prior_wrong": 0.5,
+    "posterior_wrong": 0.4347826086956522,
+    "contributing_predictions": {
+      "P2_entry_cohort_underemployment": "not_falsified",
+      "P6_reskilling_visible_failure": "unscoreable"
+    },
+    "killshot_active": [],
+    "notes": "alpha=2.00 beta=2.60 counter=0"
+  },
+  {
+    "claim_id": "claim_2_signaling_inversion",
+    "label": "Conspicuous-production signaling-regime inversion",
+    "prior_wrong": 0.5,
+    "posterior_wrong": 0.5,
+    "contributing_predictions": {
+      "P1_hyperscaler_capex_revision": "unscoreable"
+    },
+    "killshot_active": [],
+    "notes": "alpha=2.00 beta=2.00 counter=0"
+  },
+  {
+    "claim_id": "claim_3_autophagic_rosenzweig",
+    "label": "Autophagic capital with Rosenzweig signature",
+    "prior_wrong": 0.5,
+    "posterior_wrong": 0.4,
+    "contributing_predictions": {
+      "P2_entry_cohort_underemployment": "not_falsified",
+      "P5_energy_realization_gap": "not_falsified"
+    },
+    "killshot_active": [],
+    "notes": "alpha=2.00 beta=3.00 counter=0"
+  },
+  {
+    "claim_id": "claim_4_hopf_irreversibility",
+    "label": "Hopf-induced institutional irreversibility, not saddle-node",
+    "prior_wrong": 0.5,
+    "posterior_wrong": 0.5,
+    "contributing_predictions": {
+      "P7_credentialing_tightening": "unscoreable"
+    },
+    "killshot_active": [],
+    "notes": "alpha=2.00 beta=2.00 counter=0"
+  },
+  {
+    "claim_id": "claim_5_double_loaded_pension",
+    "label": "Double-loaded pension contradiction",
+    "prior_wrong": 0.5,
+    "posterior_wrong": 0.4,
+    "contributing_predictions": {
+      "P3_pension_mag7_trim_cascade": "not_falsified"
+    },
+    "killshot_active": [],
+    "notes": "alpha=2.00 beta=3.00 counter=0"
+  },
+  {
+    "claim_id": "claim_6_pe_credentialed",
+    "label": "PE as institutional form of credentialed-rent extraction",
+    "prior_wrong": 0.5,
+    "posterior_wrong": 0.5,
+    "contributing_predictions": {
+      "P10_pe_credentialed_acquisition": "unscoreable"
+    },
+    "killshot_active": [],
+    "notes": "alpha=2.00 beta=2.00 counter=0"
+  }
+]

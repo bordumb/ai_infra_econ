@@ -1,0 +1,24 @@
+{
+  "status": "insufficient_data",
+  "min_required": 5,
+  "brier": 0.13833333333333334,
+  "ece": 0.3666666666666666,
+  "n_scored": 3,
+  "essay_overconfident": false,
+  "bins": [
+    {
+      "low": 0.4,
+      "high": 0.6,
+      "predicted_mean": 0.55,
+      "observed_freq": 1.0,
+      "n": 1
+    },
+    {
+      "low": 0.6,
+      "high": 0.8,
+      "predicted_mean": 0.675,
+      "observed_freq": 1.0,
+      "n": 2
+    }
+  ]
+}

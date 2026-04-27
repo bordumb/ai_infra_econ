@@ -1,0 +1,60 @@
+{
+  "used": 17,
+  "total": 24,
+  "by_tier": {
+    "free": {
+      "total": 7,
+      "used": 2
+    },
+    "manual": {
+      "total": 12,
+      "used": 12
+    },
+    "keyed": {
+      "total": 1,
+      "used": 0
+    },
+    "paid": {
+      "total": 1,
+      "used": 0
+    },
+    "hostile": {
+      "total": 3,
+      "used": 3
+    }
+  },
+  "skipped_manual": [],
+  "skipped_no_creds": [
+    "pitchbook_pe"
+  ],
+  "errored": [],
+  "data_depth": {
+    "total_rows": 829,
+    "rows_by_tier": {
+      "free": 755,
+      "manual": 71,
+      "keyed": 0,
+      "paid": 0,
+      "hostile": 3
+    },
+    "deep_sources": [
+      "sec_edgar"
+    ],
+    "shallow_sources": [
+      "hkex_filings",
+      "ny_fed_labor",
+      "ercot_load",
+      "dominion_load",
+      "sec_form_d",
+      "aba_state_bar_aggregator",
+      "hyperscaler_press_releases",
+      "pension_press_releases",
+      "tencent_capex",
+      "reskilling_outcomes",
+      "earnings_call_transcripts",
+      "goldman_ai_capex_npv",
+      "mckinsey_productivity_jcurve",
+      "cbre_datacenter_forecast"
+    ]
+  }
+}

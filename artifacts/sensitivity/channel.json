@@ -1,0 +1,19 @@
+{
+  "apparatus": "channel",
+  "parameter_names": [
+    "alpha"
+  ],
+  "first_order": [
+    0.45896414342629493
+  ],
+  "total_order": [
+    0.8669322709163347
+  ],
+  "confidence_first": [
+    0.34061738776806205
+  ],
+  "confidence_total": [
+    0.22098373898731208
+  ],
+  "samples": 192
+}

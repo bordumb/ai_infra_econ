@@ -1,0 +1,52 @@
+[
+  {
+    "id": "bain_revenue_gap",
+    "label": "Bain $800B/yr AI revenue gap (2025 estimate)",
+    "essay_value": 800.0,
+    "current_value": null,
+    "delta_pct": null,
+    "flagged": false,
+    "notes": "no live series; manual verification required",
+    "has_live_data": false
+  },
+  {
+    "id": "pave_genz_share",
+    "label": "Pave Gen Z share of public tech workforce",
+    "essay_value": 0.068,
+    "current_value": null,
+    "delta_pct": null,
+    "flagged": false,
+    "notes": "no live series; manual verification required",
+    "has_live_data": false
+  },
+  {
+    "id": "bcc_22_25_cohort_decline",
+    "label": "Brynjolfsson-Chandar-Chen 22\u201325 cohort employment decline",
+    "essay_value": -0.2,
+    "current_value": null,
+    "delta_pct": null,
+    "flagged": false,
+    "notes": "no live series; manual verification required",
+    "has_live_data": false
+  },
+  {
+    "id": "dominion_contracted_load",
+    "label": "Dominion contracted datacenter load",
+    "essay_value": 47.0,
+    "current_value": 47.0,
+    "delta_pct": 0.0,
+    "flagged": false,
+    "notes": "",
+    "has_live_data": true
+  },
+  {
+    "id": "ercot_large_load_queue",
+    "label": "ERCOT large-load interconnection queue",
+    "essay_value": 233.0,
+    "current_value": 233.0,
+    "delta_pct": 0.0,
+    "flagged": false,
+    "notes": "",
+    "has_live_data": true
+  }
+]

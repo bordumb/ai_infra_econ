@@ -1,0 +1,31 @@
+proposals:
+- prediction_id: P2_entry_cohort_underemployment
+  parameter_path: falsification.conditions[0].parameters.threshold
+  current_value: 0.4
+  proposed_value: 0.32000000000000006
+  rationale: essay survives at 0.4; tighten to 0.32000000000000006 to test more aggressively
+- prediction_id: P2_entry_cohort_underemployment
+  parameter_path: falsification.conditions[0].parameters.min_quarters
+  current_value: 1.0
+  proposed_value: 2.0
+  rationale: essay survives at 1; tighten to 2 to test more aggressively
+- prediction_id: P3_pension_mag7_trim_cascade
+  parameter_path: falsification.conditions[0].parameters.min_announcements
+  current_value: 3.0
+  proposed_value: 4.0
+  rationale: essay survives at 3; tighten to 4 to test more aggressively
+- prediction_id: P3_pension_mag7_trim_cascade
+  parameter_path: falsification.conditions[1].parameters.window_days
+  current_value: 90.0
+  proposed_value: 72.0
+  rationale: essay survives at 90; tighten to 72 to test more aggressively
+- prediction_id: P5_energy_realization_gap
+  parameter_path: falsification.conditions[0].parameters.threshold_gw
+  current_value: 25.0
+  proposed_value: 20.0
+  rationale: essay survives at 25.0; tighten to 20.0 to test more aggressively
+- prediction_id: P5_energy_realization_gap
+  parameter_path: falsification.conditions[1].parameters.threshold_gw
+  current_value: 95.0
+  proposed_value: 76.0
+  rationale: essay survives at 95.0; tighten to 76.0 to test more aggressively

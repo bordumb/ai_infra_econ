@@ -1,0 +1,22 @@
+[
+  {
+    "entity_id": "msft",
+    "fiscal_quarter": "FY2025-Q2",
+    "framing": "growth",
+    "confidence": 0.95,
+    "supporting_quotes": [
+      "Capital expenditures continue to scale to meet growing demand for AI services",
+      "We're focused on investing in our AI-led growth opportunities"
+    ]
+  },
+  {
+    "entity_id": "msft",
+    "fiscal_quarter": "FY2025-Q2",
+    "framing": "growth",
+    "confidence": 0.95,
+    "supporting_quotes": [
+      "Capital expenditures continue to scale to meet growing demand for AI services",
+      "We're focused on investing in our AI-led growth opportunities"
+    ]
+  }
+]

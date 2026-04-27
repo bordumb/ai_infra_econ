@@ -1,0 +1,41 @@
+{
+  "candidates": [
+    {
+      "model": "rosenzweig_macarthur",
+      "sse": 0.0,
+      "n": 41,
+      "aic": -1120.8718657530703
+    },
+    {
+      "model": "macarthur_consumer_resource",
+      "sse": 428.6559883010321,
+      "n": 41,
+      "aic": 108.23038817702775
+    },
+    {
+      "model": "goodwin",
+      "sse": 538.6992398529962,
+      "n": 41,
+      "aic": 117.59899942808498
+    },
+    {
+      "model": "lotka_volterra",
+      "sse": 539.4914898283477,
+      "n": 41,
+      "aic": 117.65925269115097
+    },
+    {
+      "model": "ratio_dependent",
+      "sse": 2335.3694746464826,
+      "n": 41,
+      "aic": 177.73648628951207
+    },
+    {
+      "model": "wang_hu",
+      "sse": 3160260621377399.0,
+      "n": 41,
+      "aic": 1323.0102119284736
+    }
+  ],
+  "best_by_aic": "rosenzweig_macarthur"
+}

@@ -1,0 +1,433 @@
+[
+  {
+    "claim_id": "claim_1_apparatus_1",
+    "prior_id": "susskind_2015",
+    "delta_strength": 0.72,
+    "failure_modes": [
+      "The claim asserts a 'no-go theorem' but the summary only describes a 'quantitative prediction'\u2014a prediction is not a theorem; the formal status of the result is overclaimed relative to what is described.",
+      "Susskind & Susskind's prose framing already gestures at the recursion problem (novices lose the rungs of the ladder); a quantitative restatement may be a formalization rather than a genuine conceptual delta unless the variance-collapse mechanism yields predictions Susskind's framing cannot.",
+      "'Variance collapse' as a mechanism is borrowed from ML/statistics; without specifying the encoder model, loss, and data-generating process, the claim that 'training policy on encoder cannot recover lost capacity' may be a definitional artifact rather than an empirical or theorem-grade result.",
+      "No operationalization is given for 'lost capacity' or 'pipeline degradation'\u2014if these are defined in terms of encoder variance, the impossibility result is circular.",
+      "The prior is from 2015 but substantial intervening literature (Brynjolfsson, Acemoglu & Restrepo, deskilling literature, human-AI complementarity work) may already contain quantitative versions; comparison only to Susskind understates the relevant prior art and inflates apparent novelty.",
+      "Claim of irrecoverability via 'training policy on encoder' is strong; counterexamples (curriculum design, synthetic data, human-in-the-loop sampling) are plausible escape hatches not obviously precluded."
+    ],
+    "rationale": "There is a real delta in kind: moving from prose problem-statement to a quantitative mechanism (variance collapse) with an impossibility-flavored corollary is a meaningful advance over Susskind's qualitative framing. However, the delta is weakened by (a) overclaimed formal status ('no-go theorem' vs. 'prediction'), (b) narrow choice of prior that ignores closer quantitative antecedents in economics and ML deskilling literatures, and (c) underspecified mechanism that risks tautology. Net: a defensible but not dominant delta; survives hostile review only if the encoder model and irrecoverability proof are independently specified."
+  },
+  {
+    "claim_id": "claim_1_apparatus_1",
+    "prior_id": "acemoglu_restrepo",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "The claim conflates a statistical/ML construct (variance collapse in encoder inputs) with a labor-economic framework (task-based displacement); the analogy is not formally established, so the 'no-go theorem' may be category-error rather than a genuine extension.",
+      "Acemoglu & Restrepo already accommodate reskilling frictions and incomplete task reallocation; a 'cannot recover lost capacity' result may be a quantitative restatement rather than a novel theoretical delta.",
+      "The 'no-go' framing requires formal impossibility proof; absent stated assumptions (loss function, policy class, identifiability conditions), the theorem status is unsubstantiated.",
+      "Quantitative pipeline degradation predictions depend on unstated distributional assumptions about worker-task embeddings; without empirical calibration the delta is non-falsifiable.",
+      "Prior literature on skill-biased technical change and human capital depreciation (Heckman, Autor) likely subsumes the 'lost capacity' claim, narrowing the novelty window.",
+      "The claim does not specify what 'training policy on encoder' maps to in the labor context (firm-sponsored training? public reskilling?), making the impossibility scope ambiguous."
+    ],
+    "rationale": "There is a plausible delta in formalizing why reskilling fails when the representational substrate (encoder inputs) has collapsed variance\u2014this is sharper than A&R's task-displacement accounting. However, the delta's strength is undermined by (i) unclear formal mapping between ML and labor primitives, (ii) likely overlap with existing human-capital-depreciation literature, and (iii) the 'no-go theorem' label being stronger than typical such results support without explicit axioms. Under hostile review, the contribution reads as a suggestive reframing rather than a proven impossibility extending A&R."
+  },
+  {
+    "claim_id": "claim_1_apparatus_1",
+    "prior_id": "korinek_suh_2024",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Korinek & Suh already model capacity/upper-tail exhaustion as a driver of automation outcomes; the claim's 'variance collapse' may be a relabeling of tail/capacity loss without a formally distinct mechanism",
+      "The 'no-go theorem against reskilling' is asserted rather than demonstrated \u2014 no formal proof structure, assumptions, or boundary conditions are provided in the delta summary",
+      "Quantitative pipeline degradation prediction is claimed but no functional form, parameters, or testable thresholds are given to distinguish it from prior qualitative tail-exhaustion arguments",
+      "Encoder-input framing imports ML terminology onto an economic substrate; risks category error if 'encoder' is metaphorical rather than a literal model component with measurable variance",
+      "Prior already implies reskilling limits at the upper tail; impossibility (no-go) vs. difficulty (Korinek-Suh) is a strong-form claim requiring exclusion of all training policies, not just policies-on-encoder",
+      "Scope of 'training-policy-on-encoder' is narrower than 'reskilling' broadly construed \u2014 defeating one policy class does not establish a no-go result",
+      "No identification strategy distinguishes variance collapse from confounders like distribution shift, selection, or measurement collapse"
+    ],
+    "rationale": "The claim gestures at two genuine potential deltas over Korinek & Suh: (1) a quantitative degradation predictor, and (2) an impossibility result rather than a tendency. Both would be meaningful advances if substantiated. However, the summary provides neither the formal apparatus for the no-go theorem nor the quantitative form of the degradation prediction, so on hostile review the delta reduces to a re-description of upper-tail capacity exhaustion in encoder-variance language. Some novelty is plausible in the mechanism specification, but the strong claims are under-supported, yielding a low-to-moderate delta strength."
+  },
+  {
+    "claim_id": "claim_1_apparatus_1",
+    "prior_id": "shumailov_2024",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Shumailov et al. already formalize variance collapse and demonstrate cumulative degradation across generations; the 'quantitative pipeline degradation prediction' may be a direct corollary rather than a novel delta.",
+      "The 'no-go' framing for reskilling-on-encoder is asserted but not clearly distinguished from existing model-collapse impossibility arguments (tail loss is irrecoverable without fresh real data) already implicit in the prior.",
+      "Claim conflates two distinct results (quantitative degradation curve + architectural no-go) without specifying which is novel; risks 'delta by recombination' rather than new theorem.",
+      "No specification of the function class, loss, or recovery operator over which the no-go holds \u2014 without this, the theorem is not strictly stronger than Shumailov's variance-collapse result.",
+      "Possible scope inflation: extending a statistical collapse result to a structural claim about encoder retraining requires assumptions (e.g., information-theoretic bottleneck) that may simply restate the prior.",
+      "Lack of empirical pipeline measurements distinguishing predicted degradation rate from baseline Shumailov dynamics."
+    ],
+    "rationale": "The claimed delta has two components: (a) a quantitative degradation prediction and (b) a no-go theorem for encoder-side reskilling. Component (a) is plausibly a tightening of Shumailov's qualitative variance-collapse result but is not obviously novel without a sharper rate or constant. Component (b) could be genuinely new if it formalizes an architectural impossibility, but as stated it reads as a natural corollary of variance collapse: if information is lost in the data distribution, retraining the encoder on collapsed data cannot restore it. Under hostile review, the delta is weak-to-moderate \u2014 defensible only if the authors produce (i) an explicit rate function absent in Shumailov, and (ii) a formal operator-theoretic statement showing encoder retraining lies in the kernel of the recoverable-information map. Absent those, a reviewer would likely classify this as an extension/repackaging."
+  },
+  {
+    "claim_id": "claim_1_apparatus_1",
+    "prior_id": "luo_2010",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Luo (2010) already establishes Shannon-style capacity bounds on worker information processing; quantitative degradation predictions may be straightforward corollaries rather than novel",
+      "'No-go theorem against reskilling' is a strong claim that likely requires assumptions (e.g., fixed encoder architecture, stationary input distribution) that Luo's framework can accommodate or already implies",
+      "Variance-collapse mechanism may be a relabeling of rate-distortion arguments already present in the rational inattention literature",
+      "The distinction between 'training policy on encoder' vs. capacity expansion may collapse under Luo's framework if encoder capacity is the binding constraint",
+      "Pipeline degradation as a quantitative prediction needs empirical or formal calibration not obviously absent in prior work",
+      "Claim of irrecoverability (no-go) is stronger than Luo's bound but may not be independently established\u2014could be assumed rather than derived"
+    ],
+    "rationale": "The claimed delta adds a dynamic/training-policy dimension and a sharper irrecoverability result on top of Luo's static capacity bound. This is a plausible extension but the core mechanism (information bottleneck limiting downstream capacity) is already in Luo. The 'no-go' framing is rhetorically stronger but may reduce to Luo's bound under hostile reading. Variance-collapse as a specific mechanism could be genuinely novel if formally tied to encoder dynamics, but the summary does not establish this clearly. Moderate-low delta strength under adversarial review."
+  },
+  {
+    "claim_id": "claim_2_signaling_inversion",
+    "prior_id": "milgrom_roberts_1986",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "The claimed 'inversion' is not actually inverted relative to Milgrom-Roberts (1986): MR already predicts that observable, non-NPV-justified expenditure can be a positive signal of type/quality, so positive market reaction to dissipative capex is consistent with, not a regime change from, the prior.",
+      "'Punishment of discipline-framed cuts' is the dual of MR's separating equilibrium (low signaling = low type); framing this as a new regime conflates managerial framing with the underlying signaling mechanism.",
+      "No identification of a true regime break: claim lacks a counterfactual prior period in which markets rewarded NPV-discipline and punished dissipative capex with comparable framing/sample.",
+      "Selection/era confound: AI/hyperscaler capex sample may be picking up growth-option (real-options) revaluation rather than dissipative signaling, which MR does not address but does not invert either.",
+      "Endogeneity of 'discipline framing': cuts announced as discipline may signal demand weakness, so negative reaction is explained by information content, not signaling-regime inversion.",
+      "Ambiguity about whether the capex is truly 'non-NPV-justified' ex ante vs. perceived NPV-positive by market\u2014undermines the dissipative-signal classification.",
+      "No formal model showing parameter region where MR's equilibrium flips; verbal regime claim without comparative statics."
+    ],
+    "rationale": "The claim describes phenomena largely predicted by Milgrom-Roberts rather than inverting them: dissipative spending rewarded, non-spending penalized is the canonical separating outcome. The novelty would have to lie in a documented historical regime where the sign was reversed and has now flipped, but the delta summary does not establish that prior regime, control for growth-option revaluation, or formalize the inversion. Some weak delta survives only insofar as the claim emphasizes framing effects and a measurable cross-sectional sign on discipline announcements, which MR does not directly model."
+  },
+  {
+    "claim_id": "claim_2_signaling_inversion",
+    "prior_id": "trueman_1986",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Regime-change assertion lacks specified time window, sample, and identification strategy distinguishing 'current regime' from Trueman's era",
+      "No operational definition of 'non-NPV-justified capex' \u2014 risk of ex-post labeling; markets may still be pricing private NPV signals (AI/compute optionality) that look non-NPV to outsiders",
+      "'Punished discipline-framed cuts' is consistent with standard signaling (cuts reveal poor opportunity set) and does not require inversion of Trueman",
+      "Selection bias: salient mega-cap AI capex anecdotes (MSFT, META, GOOG) generalized to a regime claim without cross-sectional evidence",
+      "Confounds framing/narrative effects with the underlying signaling equilibrium; Trueman's model is about information content, not management rhetoric",
+      "No formal model showing equilibrium inversion; could be a temporary sentiment/factor rotation rather than a regime",
+      "Event-study methodology, controls for guidance, buybacks, and concurrent earnings surprises not specified",
+      "Base rate: prior literature (McConnell-Muscarella, Chan et al.) already documents heterogeneity; 'inversion' may be overstatement of conditional effects"
+    ],
+    "rationale": "The claim posits a strong qualitative reversal of a canonical result, but as stated it is more rhetorical than identified. Plausible mechanisms exist (growth-option premia, AI arms-race narratives) and casual evidence is suggestive, yet the delta conflates framing with signaling equilibrium, lacks a falsifiable test, and could be reconciled with Trueman by reinterpreting 'NPV-justified' to include hard-to-observe option value. Without cross-sectional CARs conditioning on capex justification quality and a defined regime break, the inversion claim is weakly supported."
+  },
+  {
+    "claim_id": "claim_2_signaling_inversion",
+    "prior_id": "jensen_1986",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Selection bias: positive reactions to AI/strategic capex announcements may reflect updated NPV expectations (perceived positive returns), not abandonment of Jensen's framework \u2014 the market may simply believe these projects are NPV-positive",
+      "Endogeneity: 'discipline-framed cuts' punished may signal weak growth opportunities or competitive retreat, consistent with Jensen if the cut signals lost investment opportunities rather than disciplined free-cash-flow return",
+      "Regime inversion claim requires showing same project-type that would have been punished in 1986-style empire-building is now rewarded; without matched comparison, this is observational confounding with sector/macro AI hype cycle",
+      "Short-window event studies may capture momentum/narrative trading rather than fundamental signaling equilibrium shift",
+      "Survivorship and sample-selection: cherry-picking salient hyperscaler examples (MSFT, META, GOOG capex) ignores cross-sectional evidence where overinvestment is still punished",
+      "Jensen's theory is conditional on free cash flow and weak governance; if firms now have stronger governance or genuine growth options, no inversion is needed \u2014 Jensen still holds, parameters differ",
+      "Conflates signaling regime with information environment: better disclosure about AI ROI may make capex appear NPV-justified even if framed as 'conspicuous'",
+      "'Conspicuous production' as construct lacks falsifiable measurement distinct from ordinary strategic capex"
+    ],
+    "rationale": "The claim of regime inversion is bold but vulnerable. The most parsimonious alternative is that markets perceive current large capex (AI infrastructure) as NPV-positive given platform/winner-take-most dynamics, leaving Jensen's framework intact with shifted priors on project returns. To establish genuine inversion, the claimant would need to show that capex explicitly acknowledged as non-NPV-justified is rewarded \u2014 a high bar rarely met in cited evidence. Punishment of discipline-framed cuts is also consistent with Jensen when cuts signal opportunity-set deterioration. Delta has surface appeal but plausibly reduces to a parameter shift, not a regime change."
+  },
+  {
+    "claim_id": "claim_2_signaling_inversion",
+    "prior_id": "brown_2019",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Brown (2019) already conceptualizes firm-level conspicuous waste as signaling, so 'positive market reaction to non-NPV-justified capex' is a direct application rather than a regime-change finding.",
+      "No temporal comparison data cited to substantiate 'inversion' \u2014 claim asserts a regime change without identifying the prior regime's empirical baseline (e.g., pre-period event studies showing punishment of waste, reward of discipline).",
+      "Ambiguity in 'discipline-framed cuts': cost-cut announcements have shown mixed market reactions for decades (cf. restructuring literature), undermining novelty of 'punishment' finding.",
+      "Selection/confounding: positive reactions to capex announcements may reflect growth-option signaling (Myers, McConnell-Muscarella) rather than Veblenian conspicuous-waste inversion.",
+      "Operationalization gap: 'non-NPV-justified' is unobservable to the market in real time; claim likely conflates announced capex with ex-post NPV assessment.",
+      "Regime-inversion claims require structural break tests; absent such evidence, the delta is interpretive rather than empirical.",
+      "Brown's framework is descriptive/institutionalist; claiming an 'inversion' relative to it may be a category error since Brown does not predict a stable signaling sign to invert."
+    ],
+    "rationale": "The claim's delta over Brown (2019) is weak-to-moderate. Brown already locates conspicuous waste at the firm level as a signaling phenomenon, so rewarding non-NPV capex is consistent with\u2014not an inversion of\u2014that frame. The genuinely novel content would be the regime-change/temporal-inversion component, but nothing in the summary establishes a prior baseline regime, a structural break, or rules out competing explanations (growth options, restructuring-cost signals, managerial-entrenchment discounts). Without those, the 'inversion' is rhetorical packaging on an extension of Brown rather than a defensible delta."
+  },
+  {
+    "claim_id": "claim_2_signaling_inversion",
+    "prior_id": "cornell_damodaran_2020",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Observational equivalence: positive market reactions to large AI capex are equally consistent with Cornell & Damodaran's 'big market delusion' (mispricing/herding) as with a novel signaling-regime story; the claim does not provide an identification strategy distinguishing the two.",
+      "Selection/temporal bias: 'current regime' is undefined and likely cherry-picked around hyperscaler announcements (2023-2024); without a pre-specified event window and control sample, the regime-change claim is unfalsifiable.",
+      "Missing counterfactual: punishment of 'discipline-framed cuts' is not benchmarked against firms cutting capex for non-AI reasons; could reflect growth-expectation revisions rather than signaling inversion.",
+      "No formal model of the alleged signaling equilibrium (separating vs pooling), so 'inversion' is rhetorical rather than a testable comparative static against the prior.",
+      "Prior is broader than characterized: Cornell & Damodaran do allow for episodes where prices reward capex during bubbles, which is consistent with \u2014 not distinct from \u2014 the claimed reaction pattern.",
+      "Confounds with macro/rate regime, narrative momentum, and index inclusion flows that the claim does not control for.",
+      "Conspicuous-production framing imports a Veblen/Spence hybrid without specifying the cost structure that makes signaling credible for AI capex specifically."
+    ],
+    "rationale": "The claim asserts a regime change in how markets price capex signals, but as stated it is observationally indistinguishable from the prior's mispricing account and lacks an identification strategy, formal signaling model, or pre-registered event-study design. The 'punished discipline' stylized fact is suggestive but under-identified. Some genuine novelty exists in reframing the mechanism (signaling vs delusion), which could yield differential predictions (e.g., insider trading patterns, cross-sectional response to capex credibility), but none are articulated. Delta is weak-to-moderate and currently fails hostile review."
+  },
+  {
+    "claim_id": "claim_3_autophagic_rosenzweig",
+    "prior_id": "streeck_2014",
+    "delta_strength": 0.78,
+    "failure_modes": [
+      "Streeck offers a literary/diagnostic thesis with no formalism, so 'adding a model' is a low bar that may amount to mathematical window-dressing rather than substantive theoretical advance",
+      "Rosenzweig-MacArthur predator-prey is a generic ecological template; mapping AI capital to predator and cognitive wages to prey is metaphorical and not derived from micro-foundations of labor markets or capital accumulation",
+      "Type II functional response and carrying capacity require empirical calibration (handling time, K for cognitive labor) that is not obviously identifiable; risk of unfalsifiable parameter fitting",
+      "Hopf bifurcation as a 'signature' is a generic outcome of RM models; observing cycles in AI/labor data would not uniquely confirm this mechanism vs. other oscillatory theories (Goodwin, real business cycle, Minsky)",
+      "Goodwin (1967) already provides a Lotka-Volterra model of capital-labor dynamics; the claim's novelty over Goodwin is not addressed and may be larger threat than Streeck",
+      "'Autophagic' framing implies self-consumption but predator-prey is allophagic by construction; conceptual mismatch with Streeck's overdose/self-destruction imagery",
+      "No specification of what 'cognitive wage' means as a measurable stock/flow variable that obeys logistic growth"
+    ],
+    "rationale": "Against Streeck specifically the delta is real: Streeck has no model, the claim provides a formal dynamical system with testable bifurcation structure, and predator-prey with Hopf yields qualitatively different predictions (endogenous cycles) than Streeck's terminal-decline narrative. However, the relevant prior for hostile review is not Streeck but Goodwin-class models of capital-labor dynamics, against which the delta shrinks substantially. The Streeck comparison is somewhat of a straw prior."
+  },
+  {
+    "claim_id": "claim_3_autophagic_rosenzweig",
+    "prior_id": "goodwin_1967",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Role-swap (capital as predator, wages as prey) is not novel: Desai (1973), Pohjola (1981), and subsequent Goodwin extensions already explored alternative predator-prey assignments and reversed roles.",
+      "Adding a Holling Type II functional response to Goodwin-class models is well-trodden ground (e.g., Desai-Pohjola variants, Sportelli 1995, Veneziani & Mohun); Rosenzweig-MacArthur enrichment is textbook ecology imported into economics decades ago.",
+      "Hopf bifurcation from carrying-capacity enrichment is the canonical Rosenzweig (1971) 'paradox of enrichment' result \u2014 claiming this as a delta conflates importing a known mechanism with producing a new one.",
+      "'Autophagic capital' framing is largely rhetorical relabeling; the mathematical structure (2D ODE, saturating predation, logistic prey) is isomorphic to standard Rosenzweig-MacArthur, so the delta over Goodwin is mediated entirely by a known ecological model rather than a novel economic mechanism.",
+      "No specification of what 'cognitive wage' carrying capacity means operationally \u2014 risk that the enrichment term is ad hoc rather than derived from labor-market microfoundations.",
+      "Hopf existence is generic in such systems; without parameter identification or empirical calibration, the claimed signature is not discriminating against Goodwin or its extensions."
+    ],
+    "rationale": "The claim combines two moves \u2014 swapping predator/prey roles in Goodwin and adding Rosenzweig-MacArthur enrichment \u2014 both of which exist independently in the literature. The compound may be mildly novel in framing (AI capital specifically as autophagic predator on cognitive labor), but the formal delta against Goodwin 1967 is weak because intermediate priors (Desai, Pohjola, Sportelli, and ecological-economic crossovers) already cover the structural innovations. Strength is non-zero because the specific economic interpretation and the Hopf-from-enrichment signature applied to AI/cognitive-labor dynamics is a plausibly fresh application, but as a theoretical delta it is closer to recombination than invention."
+  },
+  {
+    "claim_id": "claim_3_autophagic_rosenzweig",
+    "prior_id": "wang_hu_2026",
+    "delta_strength": 0.55,
+    "failure_modes": [
+      "Mere sign-flip of predation direction in a Lotka-Volterra-class model is a low-novelty transformation; reviewers will argue it is a relabeling rather than a substantive theoretical contribution unless the inverted assignment yields qualitatively different empirical predictions.",
+      "Adding Type II (Holling) functional response and a carrying capacity to obtain Rosenzweig-MacArthur dynamics is a textbook extension (Rosenzweig 1971); the Hopf bifurcation and paradox-of-enrichment are standard consequences, not new phenomena.",
+      "The claim does not specify what economic mechanism justifies saturating predation (handling time) of AI capital on cognitive wages, leaving the Type II form ad hoc relative to Wang & Hu's GLV.",
+      "No identification strategy is offered to distinguish predator=capital vs predator=wage empirically; both directions can fit similar oscillatory data, so the inversion may be observationally equivalent.",
+      "Carrying capacity for cognitive wage is undefined (labor supply? human capital stock?); without microfoundation this is a free parameter that absorbs the Hopf result.",
+      "Prior (Wang & Hu 2026) likely already discusses limit cycles or stability in GLV form; reviewer will demand explicit proof that Rosenzweig signature (e.g., specific phase-lag, amplitude-period scaling, enrichment-induced destabilization) is absent in their framework.",
+      "'Autophagic' framing is not operationalized \u2014 if capital consumes the wage base it depends on, the system may need a third (resource) compartment, making 2D Rosenzweig structurally inadequate."
+    ],
+    "rationale": "The delta combines two moves: (i) inverting predator-prey roles vs. Wang & Hu, and (ii) swapping GLV for Rosenzweig-MacArthur. Each move individually is small and well-precedented. Together they do produce a distinct dynamical signature (Hopf via enrichment, paradox-of-enrichment) that GLV does not generically exhibit, which is a genuine and testable contrast. However, without microfoundation for Type II predation in an economic context, without an empirical discriminator between the two predation directions, and without showing Wang & Hu cannot reproduce the same limit cycles by parameter choice, the delta is vulnerable. Strength is moderate: real mathematical content exists, but the economic-theoretic novelty is thin and the inversion alone is contestable as relabeling."
+  },
+  {
+    "claim_id": "claim_3_autophagic_rosenzweig",
+    "prior_id": "brander_taylor_1998",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Mathematical core (predator-prey with logistic prey + Type II functional response) is the textbook Rosenzweig-MacArthur 1963 model, not novel; Brander-Taylor already adapted such dynamics to economics, so the structural delta over the prior is mainly a relabeling.",
+      "Reassigning 'capital' as predator and 'cognitive wage' as prey is an interpretive/metaphorical move; without a derivation showing the Type II saturation arises from microfoundations of AI capital consuming cognitive labor, it risks being an analogy rather than a model.",
+      "Hopf bifurcation via carrying-capacity enrichment (paradox of enrichment) is a known consequence of Rosenzweig-MacArthur; claiming it as an enrichment of Brander-Taylor understates that B-T's Schaefer harvest form already admits limit cycles under extensions in the literature.",
+      "'Autophagic' framing is not formally defined here \u2014 unclear whether capital literally consumes its own demand base (closing the loop) or merely depletes wages; if the former, the two-equation predator-prey structure may be insufficient and a third equation (capital reinvestment from wage-derived demand) is needed, which would actually differentiate from B-T but is not specified.",
+      "No empirical signature distinguishing this from generic B-T cycles is offered; identification claim is weak.",
+      "Prior art beyond Brander-Taylor (e.g., Goodwin 1967 class-struggle predator-prey, which already maps wages\u2194employment as prey-predator) is a closer antecedent and arguably dominates the claimed delta."
+    ],
+    "rationale": "The claimed delta consists of (a) a relabeling of predator/prey roles to AI capital and cognitive wages and (b) adding Type II response with logistic prey to obtain Hopf. Component (b) is standard Rosenzweig-MacArthur and not a delta over the broader literature, only over B-T narrowly. Component (a) is closer to Goodwin's growth-cycle model than to B-T, so the chosen prior is a weak benchmark; against Goodwin the delta nearly vanishes. The novelty that could survive \u2014 an autophagic closure where capital's predation undermines its own demand base \u2014 is gestured at in the label but not instantiated in the stated structure. Under hostile review the delta is modest at best."
+  },
+  {
+    "claim_id": "claim_3_autophagic_rosenzweig",
+    "prior_id": "alemohammad_2023",
+    "delta_strength": 0.78,
+    "failure_modes": [
+      "Terminological collision with 'autophagy' may mislead readers into expecting a direct extension of Alemohammad/Shumailov's data-feedback results, when the claim is actually in a different domain (capital-labor macro dynamics).",
+      "Predator-prey/Rosenzweig-MacArthur with Type II + carrying capacity yielding Hopf is textbook ecology (Rosenzweig 1971); novelty lies only in the economic mapping, not the math.",
+      "Assignment of 'AI capital = predator' and 'cognitive wage = prey' is not uniquely motivated; one could equally invert (labor consumes capital services) without empirical discrimination.",
+      "No mechanistic link is established between ML model collapse (the prior's actual content) and the proposed macro-cycle, so the 'autophagic' branding is metaphorical rather than a genuine extension.",
+      "Hopf bifurcation existence is generic in such systems; without parameter identification or empirical calibration, the prediction is not risky.",
+      "Carrying-capacity enrichment in economic capital lacks a clear microfoundation analogous to ecological K."
+    ],
+    "rationale": "The delta is real in the sense that the prior concerns within-ML data feedback loops while the claim concerns macroeconomic capital-labor dynamics \u2014 these are genuinely disjoint domains, so there is no substantive overlap to undermine the claim's distinctness. However, the delta is weakened by (a) reliance on a shared but misleading 'autophagy' label, and (b) the mathematical content (Rosenzweig-MacArthur Hopf) being standard rather than novel. The novelty is in the economic mapping, which is plausible but underdetermined. Net: the claim is distinct from the named prior but not strongly so, and the framing invites confusion with the prior rather than cleanly differentiating from it."
+  },
+  {
+    "claim_id": "claim_4_hopf_irreversibility",
+    "prior_id": "smug_ashwin_sornette_2018",
+    "delta_strength": 0.55,
+    "failure_modes": [
+      "Smug/Ashwin/Sornette already explicitly identify Hopf bifurcations in coupled financial dynamics, so 'Hopf typing' per se is not novel \u2014 the delta reduces to *which substrate* (institutional vs. stock-bond) the Hopf is applied to",
+      "The codimension-two saddle-node/Hopf framework in the prior already encompasses Hopf as a regime; claiming Hopf 'instead of' saddle-node may be a misreading \u2014 prior shows both coexist",
+      "Sigma operationalization is underspecified in the claim summary; without a concrete observable mapping it risks being a relabeling of existing order parameters",
+      "Collins scarcity rent and Hegelian negation-of-the-negation are imported from sociology/philosophy and may be decorative rather than load-bearing \u2014 they don't obviously change the dynamical content beyond the prior",
+      "'Institutional irreversibility' as a consequence of Hopf is non-trivial: Hopf is generically reversible (limit cycles can collapse as parameter retreats) unless coupled with hysteresis, which is actually the saddle-node signature the claim disavows \u2014 internal tension",
+      "No empirical discriminator offered between Hopf-irreversibility and saddle-node-irreversibility in institutional time series"
+    ],
+    "rationale": "The prior already contains Hopf in a codim-2 setting, so the claim's novelty rests on domain transfer (institutions vs. markets) plus auxiliary conceptual scaffolding (sigma, Collins, Hegel). The dynamical-systems delta is weak-to-moderate; the strongest potential novelty \u2014 irreversibility from Hopf alone \u2014 is in tension with standard bifurcation theory, where irreversibility typically requires saddle-node or subcritical Hopf with hysteresis. Delta is real but narrower than presented and partially undermined by an unresolved mechanism question."
+  },
+  {
+    "claim_id": "claim_4_hopf_irreversibility",
+    "prior_id": "keen_minsky",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Hopf vs saddle-node distinction is a standard taxonomy in dynamical systems; relabeling Minsky-type crises as Hopf is not novel per se \u2014 Keen and successors (Grasselli, Costa-Lima) have explicitly analyzed Hopf bifurcations in Keen-Minsky models, so the 'Hopf typing' delta is largely subsumed.",
+      "'Institutional irreversibility' is not a standard consequence of Hopf bifurcations (which generically produce reversible limit cycles); the claim conflates supercritical/subcritical Hopf with hysteresis, which is actually the saddle-node/fold mechanism the claim purports to displace.",
+      "The 'sigma operationalization' is undefined in the summary \u2014 without a concrete observable, falsifiable threshold, or estimator, it cannot be audited as a genuine methodological advance over Keen's debt-ratio dynamics.",
+      "Collins scarcity rent and Hegelian 'negation of the negation' are heterogeneous theoretical imports bolted onto a bifurcation framework; their integration risks being decorative rather than load-bearing, and neither generates a testable prediction distinct from Keen-Minsky.",
+      "'Conservation of form' as a Hegelian gloss on bifurcation topology is metaphorical; it does not yield new dynamical invariants beyond what normal-form theory already provides.",
+      "No quantitative or empirical discriminator is offered to distinguish Hopf-irreversibility regimes from Bautin (which already unifies sub/supercritical Hopf with fold-of-cycles) \u2014 Bautin in Keen 2020 may already cover the claimed phenomenology."
+    ],
+    "rationale": "The delta combines a contested technical reclassification (Hopf over saddle-node) with sociological and philosophical overlays. The technical core is weak: Hopf analysis of Keen-Minsky systems predates this claim, and Bautin bifurcations (cited in the prior) already encompass the codimension-2 structure where Hopf and fold-of-cycles interact, plausibly generating the irreversibility the claim attributes uniquely to Hopf. The Collins and Hegelian additions are genuinely novel framings but appear non-load-bearing without a derivation showing they constrain the dynamics or yield predictions absent from Keen 2020. Net delta is modest and largely interpretive."
+  },
+  {
+    "claim_id": "claim_4_hopf_irreversibility",
+    "prior_id": "scheffer_2009",
+    "delta_strength": 0.55,
+    "failure_modes": [
+      "Scheffer (2009) explicitly covers Hopf bifurcations and other tipping types beyond saddle-node; the prior is mischaracterized as 'tipping-equals-saddle-node', weakening the contrast.",
+      "Hopf bifurcations are generally reversible (limit cycles can be re-stabilized), so claiming Hopf produces 'irreversibility' contradicts standard dynamical systems theory unless a non-standard mechanism is specified.",
+      "The added components (Collins scarcity rent, Hegelian negation-of-the-negation) are conceptual overlays rather than formal extensions of the bifurcation framework; their integration with sigma operationalization is asserted, not demonstrated.",
+      "'Sigma operationalization' is undefined in the claim summary; without a concrete observable or estimator, the operational delta over Scheffer's variance/autocorrelation early-warning indicators is unclear.",
+      "Risk of category error: mixing institutional/sociological constructs with bifurcation typology may yield metaphor rather than mechanism.",
+      "No demonstration that empirical institutional time series exhibit Hopf signatures (e.g., growing oscillation amplitude) distinguishable from fold/saddle-node signatures."
+    ],
+    "rationale": "The claim posits a specific bifurcation-type refinement plus sociological mechanisms absent from Scheffer's generic framework, which is a legitimate direction. However, the prior is partially mischaracterized (Scheffer does treat Hopf), and the core dynamical claim\u2014that Hopf yields irreversibility\u2014runs against standard theory unless additional hysteresis or symmetry-breaking is specified. The sociological add-ons (Collins, Hegel) are genuinely novel relative to Scheffer but their formal coupling to the bifurcation typing is not evidenced in the summary. Net delta is moderate and contingent on precise definitions that are not yet provided."
+  },
+  {
+    "claim_id": "claim_4_hopf_irreversibility",
+    "prior_id": "postone_1993",
+    "delta_strength": 0.42,
+    "failure_modes": [
+      "Postone's 'form of value preserved across self-transformation' already captures conservation-of-form under negation; rebadging this as Hopf bifurcation is a mathematical metaphor, not a substantive theoretical advance unless the dynamical system is explicitly specified and empirically identified.",
+      "The Hopf-vs-saddle-node distinction requires demonstrating sustained oscillation around a destabilized fixed point with a specific eigenvalue crossing pattern; the claim does not show the operationalized sigma actually exhibits complex-conjugate eigenvalues crossing the imaginary axis in institutional data.",
+      "Collins scarcity rent is a separate mechanism (credentialism/closure) bolted onto Postone; the integration is additive rather than derivative, weakening the claim that the composite says something Postone alone cannot.",
+      "'Hegelian negation-of-the-negation as conservation of form' is essentially Postone's own framing; presenting it as delta risks circularity.",
+      "Irreversibility in Hopf bifurcations is local and parameter-dependent (subcritical Hopf can be reversed); the claim of institutional irreversibility may overreach the dynamical analogy.",
+      "No clear falsification criterion distinguishes Hopf-typed irreversibility from Postone's historical-dialectical irreversibility empirically."
+    ],
+    "rationale": "The delta offers genuine formal scaffolding (bifurcation typing, sigma operationalization, rent mechanism) that Postone lacks, which is a real contribution if the dynamical model is concretely specified and tested. However, the core conceptual content\u2014conservation of value-form through negation\u2014is already in Postone, and the Hopf framing currently functions more as mathematical translation than as a mechanism yielding novel predictions. Without demonstrated eigenvalue dynamics or differential empirical implications versus saddle-node or Postone's own account, the delta is suggestive but underdetermined."
+  },
+  {
+    "claim_id": "claim_4_hopf_irreversibility",
+    "prior_id": "collins_1979",
+    "delta_strength": 0.55,
+    "failure_modes": [
+      "Collins (1979/2019) already provides a robust account of credential inflation as scarcity rent and as a self-reinforcing closure dynamic; adding a 'Hopf bifurcation' label may be ornamental dynamical-systems dressing rather than substantive theoretical advance.",
+      "The claim conflates three independent moves (Hopf typing, sigma operationalization, Hegelian negation-of-negation) into one delta, making it hard to isolate what is genuinely novel beyond Collins.",
+      "No empirical operationalization of the supposed Hopf signature (limit cycle, complex-conjugate eigenvalue crossing) is shown to be distinguishable from Collins's already-cyclical inflation/devaluation narrative.",
+      "Saddle-node vs. Hopf distinction requires a parameterized dynamical model with identified state variables and bifurcation parameter; absent that, 'irreversibility' is a metaphor, not a theorem.",
+      "Hegelian 'conservation of form' framing risks unfalsifiability: any persistence of credentialing can be retrofitted as negation-of-negation.",
+      "Prior work in sociophysics and Padgett-style autocatalytic models has already formalized institutional lock-in via nonlinear dynamics; the Hopf claim may not be novel against that broader prior set, even if novel against Collins narrowly.",
+      "Scarcity rent is Collins's own mechanism; reusing it weakens rather than strengthens the delta."
+    ],
+    "rationale": "Against Collins specifically, there is a plausible formal delta: Collins offers a verbal/historical mechanism, while a Hopf-typed model would specify oscillatory irreversibility distinct from monotone saddle-node collapse. That is a legitimate refinement if the dynamical apparatus is actually instantiated and the sigma operationalization yields testable predictions Collins cannot generate. However, as stated the delta is largely typological relabeling plus philosophical gloss; the scarcity-rent component is Collins's, and the Hopf/Hegel additions are asserted rather than demonstrated. Moderate but not strong delta."
+  },
+  {
+    "claim_id": "claim_5_double_loaded_pension",
+    "prior_id": "blackburn_2002",
+    "delta_strength": 0.55,
+    "failure_modes": [
+      "Blackburn already articulates the structural contradiction that workers' pension assets are invested in capital that disciplines/displaces those same workers \u2014 the 'wrong-way' logic is arguably the core thesis, not a delta.",
+      "The claimed novelty reduces to specifying a sector (tech/cognitive labor) and a sign convention; sectoral specialization is not a theoretical advance unless a distinct mechanism is shown.",
+      "'Same variable with opposite signs on asset and liability sides' is a restatement of Blackburn's contradiction in actuarial/quant language; risk: notational repackaging mistaken for new content.",
+      "No demonstration that tech labor produces a *qualitatively different* wrong-way exposure than, e.g., manufacturing labor in Blackburn's original cases (auto, steel pension funds invested in automation).",
+      "Pension wrong-way risk is also covered in actuarial/ALM literature (e.g., correlation between sponsor covenant and asset returns) \u2014 prior art beyond Blackburn weakens the delta further.",
+      "Claim does not specify whether the contradiction is empirical (measurable correlation) or structural (definitional); ambiguity allows it to collapse into Blackburn under either reading.",
+      "'Cognitive labor' framing may smuggle in an autonomist-Marxist premise that, if dropped, leaves nothing distinguishing the claim from the 2002 prior."
+    ],
+    "rationale": "The delta survives only as a narrow specialization: applying Blackburn's contradiction to AI/cognitive-labor-displacing assets held in tech workers' DC plans, with a formal sign-convention framing. That specialization is plausibly novel in presentation but the underlying mechanism is Blackburn's. Without a distinct mechanism (e.g., faster feedback loop, equity-comp double-exposure beyond pensions, or a measurable tech-specific covariance not present in Blackburn's industrial cases), the claim is largely a restatement. Moderate-low delta strength."
+  },
+  {
+    "claim_id": "claim_5_double_loaded_pension",
+    "prior_id": "streeck_2014_buying",
+    "delta_strength": 0.55,
+    "failure_modes": [
+      "Streeck's framework already encompasses pension/labor contradiction as part of legitimation crisis discharged onto pensioners; the 'wrong-way risk' framing may be a finance-jargon relabeling rather than a structural extension",
+      "The double-loading mechanism (labor on both asset and liability sides) is a known feature of DB pension actuarial literature (e.g., pension finance scholarship pre-2014) \u2014 not novel to tech-cognitive labor",
+      "Specificity to 'tech-cognitive-labor' is asserted but not obviously demonstrated; same logic applies to any sector where pension fund assets correlate with sectoral labor demand",
+      "Risk of conflating two distinct claims: (a) wrong-way risk exists in pension structure (actuarial), (b) Streeck's political-economy crisis thesis \u2014 the delta straddles without clearly advancing either",
+      "No clear empirical or formal mechanism distinguishing 'tech' pension exposure from generic equity-labor correlation"
+    ],
+    "rationale": "The claim repackages a known actuarial wrong-way risk concern under Streeck's legitimation frame. There is a plausible delta in specifying the tech-cognitive-labor channel as a distinct transmission mechanism, but as stated the extension is more terminological than structural. Streeck's prior already accommodates pensioners bearing adjustment costs; adding 'same variable, opposite signs' is a sharpening, not a contradiction-level discovery, unless the tech-specific correlation structure is shown to differ quantitatively or qualitatively from generic pension wrong-way risk. Moderate delta strength contingent on unstated formalization."
+  },
+  {
+    "claim_id": "claim_5_double_loaded_pension",
+    "prior_id": "davis_2009",
+    "delta_strength": 0.45,
+    "failure_modes": [
+      "Davis (2009) already articulates the core contradiction: workers' retirement assets are invested in firms whose layoffs/wage suppression generate the returns funding those assets. The 'same variable, opposite signs' framing is a restatement, not an extension.",
+      "Wrong-way risk as a concept is well-developed in finance (counterparty credit risk literature, Basel) and has been applied to pensions (e.g., sponsor covenant risk where firm distress correlates with underfunding). Claim does not cite or differentiate from this literature.",
+      "Pension economics literature (Ippolito, Bodie) long noted that DB pension claims are wrong-way correlated with sponsor solvency; extending to DC/401k via labor-market exposure is incremental.",
+      "'Tech-cognitive-labor specific' qualifier is asserted but not shown to produce a structurally different mechanism versus Davis's general portfolio-society claim \u2014 needs evidence that tech labor's asset/liability coupling differs in kind, not degree.",
+      "Risk of tautology: if the worker's wage and the firm's equity both depend on the same labor input, opposite signs follow by accounting identity, not novel insight.",
+      "No formalization provided (e.g., correlation structure, hedge ratio, or empirical magnitude) that would distinguish the claim from prior verbal arguments."
+    ],
+    "rationale": "The claim restates Davis's portfolio-society contradiction in wrong-way-risk vocabulary and narrows it to tech cognitive labor. The vocabulary import is mildly useful but the underlying mechanism is not new, and the tech-specific narrowing is asserted rather than demonstrated to yield distinct dynamics. Survives as a reframing, weak as an extension."
+  },
+  {
+    "claim_id": "claim_5_double_loaded_pension",
+    "prior_id": "brunnermeier_pedersen_2009",
+    "delta_strength": 0.55,
+    "failure_modes": [
+      "Brunnermeier & Pedersen is about market/funding liquidity spirals, not wrong-way risk per se; the cited 'canonical reference' for WWR is mis-attributed (canonical WWR refs are Basel/ISDA, Hull-White, Pykhtin). This weakens the framing of the delta against this specific prior.",
+      "The structural idea \u2014 same risk factor entering both asset and liability sides with opposite signs \u2014 is well-known in pension ALM literature (e.g., salary-linked liabilities vs equity assets correlated with wage growth; Sharpe 1976, Black 1989, Sundaresan & Zapatero 1997). The 'double-loaded' framing may be a relabeling rather than a novel mechanism.",
+      "Tech-cognitive-labor specificity is an empirical narrowing, not a new mechanism. Needs to show the correlation structure differs qualitatively (not just in magnitude) from generic salary-linked DB pension WWR.",
+      "Sign-opposition claim requires precise specification: is labor income a hedge (negative correlation with asset returns) or a co-mover? Tech labor compensation is often equity-linked (RSUs), which would make signs aligned, not opposite \u2014 potentially inverting the claim.",
+      "No quantitative threshold or testable prediction distinguishing this from standard pension ALM mismatch."
+    ],
+    "rationale": "The delta is plausible as a domain-specific instantiation but is weakly differentiated. The named prior (Brunnermeier-Pedersen) is a poor anchor since it does not centrally treat WWR; the real prior art lives in pension ALM and salary-linked liability literature, against which the novelty is thinner. The tech-labor angle could be genuinely new if it identifies a structural feature (e.g., AI-driven simultaneous devaluation of human capital and tech equity) absent from prior salary-WWR models, but as stated the claim is underspecified and the sign structure is not pinned down."
+  },
+  {
+    "claim_id": "claim_5_double_loaded_pension",
+    "prior_id": "tooze_chartbook_2026",
+    "delta_strength": 0.72,
+    "failure_modes": [
+      "Tooze's chartbook is a macro-fiscal framing of AI capex as stimulus; it does not address pension fund balance sheets at all, so 'contradiction' is overstated \u2014 the claim extends rather than contradicts the prior",
+      "Wrong-way risk between tech-labor exposure on assets (equity/AI capex beneficiaries) and liabilities (DB pension promises to tech-cognitive workers) needs empirical demonstration: actual pension fund allocations to AI-exposed equities correlated with sponsor workforce composition",
+      "DB pension coverage for 'tech cognitive labor' is thin in the US (mostly DC plans); the mechanism may be quantitatively small except in specific public-sector or legacy DB pools",
+      "Liability side sensitivity to labor displacement is indirect: pension liabilities depend on wage growth assumptions and discount rates, not directly on employment levels of beneficiaries (accrued benefits are largely fixed)",
+      "Same-variable-opposite-sign framing risks double-counting: AI productivity could raise asset returns AND raise wage growth assumptions, not lower them",
+      "No falsification criterion specified \u2014 what observation would refute the double-loading?",
+      "Prior is from a non-peer-reviewed Substack; calling it 'the' prior on AI macro risk understates the actual literature on pension wrong-way risk (e.g., sponsor-covariant risk, Sundaresan-Zapatero)"
+    ],
+    "rationale": "The delta is genuine in scope \u2014 Tooze does not close the pension liability loop and the claim identifies a structurally interesting wrong-way risk channel specific to AI-exposed cognitive labor. However, framing it as 'contradiction' is too strong (it is an extension into a domain Tooze did not address), and the mechanism requires empirical grounding: DB exposure to tech cognitive labor is limited, accrued liabilities are not straightforwardly labor-variable, and the sign of the wage-growth/asset-return correlation under AI is contested. The novelty over the broader pension wrong-way-risk literature (sponsor-covariant risk) also needs to be established, not just over Tooze."
+  },
+  {
+    "claim_id": "claim_6_pe_credentialed",
+    "prior_id": "appelbaum_batt_2014",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Appelbaum & Batt already document PE's strategy of acquiring operational/management infrastructure (MSOs, staffing platforms, billing) while leaving licensed clinical entities formally separate due to corporate practice of medicine doctrines \u2014 the 'captures infrastructure, leaves credentialing with licensees' structure is descriptively present in the prior.",
+      "The 'post-rupture rent renomination' framing is speculative and forward-looking; without specified rupture conditions, mechanism, or empirical anchor, it risks being unfalsifiable rhetoric rather than a testable extension.",
+      "Claim does not specify what credentialing-rent dynamics PE is positioning for that differ from already-documented surprise billing, upcoding, and referral-capture rents in Appelbaum & Batt and successor literature (e.g., Bruch, Gondi, Song).",
+      "'Credentialed-rent extraction' as institutional form may be a relabeling of existing rent-extraction analyses rather than a new causal claim; needs to identify a prediction the prior would not make.",
+      "Ignores that PE often does acquire credentialed entities directly where legally permitted (dentistry, dermatology rollups), weakening the clean infrastructure/credential split.",
+      "No specification of 'rupture' (regulatory, fiscal, legitimacy?) means the positioning claim cannot be evaluated against the prior's continuity-based rent model."
+    ],
+    "rationale": "The structural observation overlaps substantially with Appelbaum & Batt's documented PE healthcare playbook, including the legal-structural separation of operational and licensed entities. The genuinely novel element \u2014 strategic positioning for post-rupture renomination of rents \u2014 is underspecified and lacks a mechanism or empirical signature distinguishing it from ordinary rent-seeking already in the prior. Delta exists at the level of framing/teleology but is weak as a substantive advance absent specification of rupture conditions and differential predictions."
+  },
+  {
+    "claim_id": "claim_6_pe_credentialed",
+    "prior_id": "gondi_song_2017",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "Gondi & Song already identify PE as extracting rents from healthcare's regulatory/payment structure\u2014claim's 'credentialed-rent extraction' framing is largely a relabeling",
+      "'Captures operational infrastructure, leaves credentialing with licensees' describes the standard MSO/PC split that is well-documented in PE-healthcare literature predating 2017, not a novel observation",
+      "The 'post-rupture rent renomination' positioning is speculative and not empirically grounded; without specifying what rupture, when, and evidence of PE strategic positioning for it, this is unfalsifiable rhetorical extension",
+      "Claim conflates description (what PE does structurally) with prediction (positioning for future rents)\u2014the descriptive part is prior art, the predictive part lacks support",
+      "No engagement with whether PE actors actually conceive of credentialing as a separable rent-stream they're preserving vs. simply complying with corporate practice of medicine doctrines for legal reasons",
+      "'Institutional form' framing implies theoretical novelty but Gondi/Song and successors (Appelbaum, Batt) already theorize PE as institutional rent-extraction"
+    ],
+    "rationale": "The structural description (MSO captures ops, PC retains license) is standard knowledge in PE-healthcare critique, including the cited prior's lineage. The genuinely novel element\u2014positioning for post-rupture renomination\u2014is the weakest part: speculative, underspecified, and not clearly distinguishable from generic 'PE extracts rents' claims. Delta is modest reframing, not substantive advance."
+  },
+  {
+    "claim_id": "claim_6_pe_credentialed",
+    "prior_id": "bruch_cooper_gupta_2024",
+    "delta_strength": 0.35,
+    "failure_modes": [
+      "The Bruch/Cooper/Gupta empirical literature already documents PE acquiring operational infrastructure (staffing firms, ASCs, practice management) while licensed clinicians retain credentials \u2014 this is a descriptive observation, not a novel framing.",
+      "The 'credentialed-rent extraction' framing borrows from Eeckhout/Philippon/Zingales literatures on rent extraction without showing PE-specific mechanism distinct from corporate practice-of-medicine workarounds already analyzed (e.g., Adler-Milstein, Singh).",
+      "'Post-rupture rent renomination' is speculative and untestable as stated; no operationalization, no falsifier, no event study design specified. Reads as rhetorical flourish.",
+      "Fails to distinguish from existing 'lemon-dropping' and 'surprise billing' literatures (Cooper et al. on EmCare/TeamHealth) which already model PE as extracting via control of operational chokepoints adjacent to licensed authority.",
+      "No quantitative claim or counterfactual \u2014 cannot be adjudicated against Bruch/Cooper/Gupta empirics, so 'delta' is reframing rather than advance.",
+      "The credential/infrastructure split is partially false: PE does acquire credentialing-adjacent assets (residency slots via hospital acquisitions, board-prep companies, CME providers), undermining the clean separation."
+    ],
+    "rationale": "The claim restates and lightly relabels findings already present in the Bruch/Cooper/Gupta corpus and adjacent rent-extraction literature. The genuinely novel element \u2014 'post-rupture rent renomination' \u2014 is unfalsifiable as posed and does no empirical work. The credential-vs-infrastructure dichotomy is a useful heuristic but not a clean delta, since PE demonstrably touches credentialing-adjacent assets. Modest framing contribution; weak as an empirical or theoretical advance over the prior."
+  },
+  {
+    "claim_id": "claim_6_pe_credentialed",
+    "prior_id": "kosman_pe",
+    "delta_strength": 0.45,
+    "failure_modes": [
+      "The credentialed-sector specificity is not novel: Appelbaum & Batt (2014) and subsequent work explicitly analyze PE in healthcare, education, and professional services where licensure constrains entry \u2014 the 'leave credentialing with licensees, capture infrastructure' pattern is documented in healthcare PE literature (e.g., physician practice management, dental DSOs, veterinary rollups).",
+      "The 'post-rupture rent renomination' clause is doing most of the differentiating work but is speculative/forward-looking, not an empirical delta against Kosman/Stoller/Phalippou \u2014 it's a prediction layered on top of an existing structural account.",
+      "Phalippou's work on fee extraction and Stoller's monopoly framing already accommodate sector-specific rent capture; the claim conflates 'absence of explicit credentialed-rent vocabulary' with 'absence of the underlying analysis.'",
+      "No mechanism specified for why PE would prefer infrastructure-capture over licensure-capture \u2014 could be reframed as a trivial consequence of regulatory barriers to owning licenses (e.g., corporate practice of medicine doctrines), which is well-known and not a theoretical advance.",
+      "'Credentialed-rent extraction' as a category may be under-specified: does it distinguish from generic regulatory-moat investing (Munger, Thiel-style) already in the literature?",
+      "Risk of unfalsifiability: any PE acquisition in a licensed sector can be retrofitted as 'positioning for post-rupture renomination.'"
+    ],
+    "rationale": "The claim identifies a real structural pattern (PE's bifurcation of operational control vs. credentialing authority in licensed sectors) but overstates novelty against the prior. Appelbaum/Batt and the healthcare-PE literature already cover the sector-specific dynamics; Kosman/Stoller/Phalippou is being treated as a strawman of pure financialization when the broader PE-critical literature is more nuanced. The genuinely novel element \u2014 anticipating renomination of rents during institutional rupture \u2014 is conjectural and not yet supported by the kind of evidence that would distinguish it from existing accounts. Moderate-low delta strength: there is a defensible reframing here, but it requires sharper specification of mechanism and clearer demarcation from adjacent priors to hold under hostile review."
+  },
+  {
+    "claim_id": "claim_6_pe_credentialed",
+    "prior_id": "collins_1979",
+    "delta_strength": 0.55,
+    "failure_modes": [
+      "Collins already theorizes credential monopoly as a sinecure structure subject to capture; PE's role as a downstream financial extractor of credential rents is an empirical extension, not a theoretical break.",
+      "The 'separation of operational infrastructure from credentialing authority' is descriptively true of many professional service industries (law, medicine, veterinary) and has been documented in health services research (Appelbaum & Batt, Zhu & Polsky) without invoking a new mechanism.",
+      "'Post-rupture rent renomination' is speculative and underspecified \u2014 no clear definition of the rupture, the renomination mechanism, or falsifiable predictions distinguishing it from standard rent-seeking under regulatory change.",
+      "Risk of conflating financialization literature (Krippner, Lazonick) with credentialing theory and claiming the synthesis as novel without engaging either prior adequately.",
+      "Collins (2019 update) explicitly discusses credential inflation and institutional capture, narrowing the delta further.",
+      "The claim that PE 'leaves credentialing authority with licensees' may be empirically contested \u2014 PE-backed entities lobby for scope-of-practice and licensing changes, blurring the separation."
+    ],
+    "rationale": "The delta identifies a real institutional configuration (PE rollups in licensed professions) but frames it as a theoretical advance over Collins when it is better characterized as an empirical instantiation. Collins's framework already accommodates third-party extraction of credential rents; the novelty would lie in specifying the structural separation and the renomination mechanism formally, which the summary does not do. Moderate strength because the operational/credentialing split and the forward-looking renomination thesis are non-trivial framings, but they need sharper mechanism and falsifiable predictions to survive hostile review."
+  }
+]

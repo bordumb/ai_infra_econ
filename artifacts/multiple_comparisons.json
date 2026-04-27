@@ -1,0 +1,29 @@
+{
+  "predictions": [
+    "P2_entry_cohort_underemployment",
+    "P3_pension_mag7_trim_cascade",
+    "P5_energy_realization_gap"
+  ],
+  "raw": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "bonferroni": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "holm": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "benjamini_hochberg": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "n_scored": 3,
+  "power_warning": "insufficient_n: only 3 scoreable prediction(s); multiplicity adjustment technically applied but practically meaningless at this N. Need >=5 to interpret."
+}
